@@ -19,7 +19,7 @@ Make sure you have been thorough in your requirements. Some common incompletenes
 * Features apparent from the vision statement and UI sketches are missing from the feature list, or key features are not appearing in any UI sketch.
 * An important sequence of actions is not made clear in either UI sketches or a use-case.
 
-Submission
+### Submission
 
 1. Team leader creates a project repository in GitHub, share with all team members.
 2. In the **Wiki** pages of the repo, create a page named “**Iteration 1 - Requirements**”. Submit all requirements (above) in this page.
@@ -28,7 +28,7 @@ Submission
 4. Use [draw.io](http://draw.io) to draw UML Use Case Model.
 5. For UI sketches, you can scan them in if drawn by hand, or you can use a tool. All that matters is that they are easy to read. Some good UI prototyping tools are listed on the course [tools page](https://github.com/edogdu/software_engineering_course/wiki/Tools).
 
-Reading
+### Reading
 * [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
 * [JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
 
