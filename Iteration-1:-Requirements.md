@@ -27,6 +27,7 @@ Make sure you have been thorough in your requirements. Some common incompletenes
 3. You will need to make a well-organized and readable wiki.
 4. Use [draw.io](http://draw.io) to draw UML Use Case Model.
 5. For UI sketches, you can scan them in if drawn by hand, or you can use a tool. All that matters is that they are easy to read. Some good UI prototyping tools are listed on the course [tools page](https://github.com/edogdu/software_engineering_course/wiki/Tools).
+6. Print the wiki page as PDF and upload to BB.
 
 ### Reading
 * [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
