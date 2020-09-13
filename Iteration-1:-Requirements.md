@@ -26,8 +26,9 @@ Make sure you have been thorough in your requirements. Some common incompletenes
 2. Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md.
 3. You will need to make a well-organized and readable wiki.
 4. Use [draw.io](http://draw.io) to draw UML Use Case Model.
-5. For UI sketches, you can scan them in if drawn by hand, or you can use a tool. All that matters is that they are easy to read. Some good UI prototyping tools are listed on the course [tools page](https://github.com/edogdu/software_engineering_course/wiki/Tools).
-6. Print the wiki page as PDF and upload to BB.
+5. Use [draw.io](http://draw.io) to draw UI sketches (type UI in the search box). You can other tools available (see below reading).
+6. For UI sketches, you can scan them in if drawn by hand, or you can use a tool. All that matters is that they are easy to read. Some good UI prototyping tools are listed on the course [tools page](https://github.com/edogdu/software_engineering_course/wiki/Tools).
+7. Print the wiki page as PDF and upload to BB.
 
 ### Reading
 * [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
