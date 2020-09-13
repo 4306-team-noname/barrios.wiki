@@ -9,4 +9,5 @@
 * [Final Delivery]()
 
 ### UML
+* [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
 * [UML reading from JHU](http://pl.cs.jhu.edu/oose/lectures/uml.shtml) 
