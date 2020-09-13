@@ -33,5 +33,6 @@ Make sure you have been thorough in your requirements. Some common incompletenes
 * [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
 * [JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
 * [UI/UX Sketching Techniques](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
+* [Guide to UI/UX Tools 2020](https://www.karimmuhtar.com/the-definitive-guide-to-different-ux-design-tools-in-2020/)
 
 _(Adapted from http://pl.cs.jhu.edu/oose/index.shtml)_
