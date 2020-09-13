@@ -2,7 +2,7 @@
 
 ## Project Iterations
 
-* [Iteration 1: Requirements](https://github.com/edogdu/software_engineering_course/wiki/Iteration-1:-Requirements)
+* [Iteration 1: Requirements](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-1:-Requirements)
 * [Iteration 2: Design]()
 * [Iteration 3: RAD and First Implementation]()
 * [Iteration 4: Design Document]()
