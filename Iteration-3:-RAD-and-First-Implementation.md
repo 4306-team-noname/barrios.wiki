@@ -1,6 +1,6 @@
 ## To do:
 1. Complete RAD document (below)
-2. Start first implementation
+2. Start first implementation, and submit a list of the programs completed (below)
    1. Actively use GitHub for (a) source code development, (b) project management, (c) issue resolution,
    2. Update wiki pages for requirement and design changes during development.
 
@@ -37,6 +37,7 @@
 - [Use Case Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf)
 - [Object/Domain Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/DomainModel-UML_short.pdf)
 - [Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf)
+- [Sommerville's Case Studies](https://iansommerville.com/software-engineering-book/case-studies/)
 
 ### First Implementation
 
