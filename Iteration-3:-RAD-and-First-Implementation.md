@@ -38,8 +38,8 @@
 - [Object/Domain Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/DomainModel-UML_short.pdf)
 - [Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf)
 - [Sommerville's Case Studies](https://iansommerville.com/software-engineering-book/case-studies/)
-- [User Flow Tools and Templates]()
-  - [Online (mobile) Shop]()
+- [User Flow Tools and Templates](https://www.mockplus.com/blog/post/user-flow-tools)
+  - Example: [Online (mobile) Shop](https://overflow.io/s/JFYWDY?node=ea0b2b6b)
 
 
 ### First Implementation
