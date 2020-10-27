@@ -16,3 +16,6 @@
 
 ### UML Tools
 * [draw.io](http://draw.io)
+
+### Fall 2020 Projects
+* [RapidContactTracer](https://github.com/arteezyvo/RapidContactTracer)
