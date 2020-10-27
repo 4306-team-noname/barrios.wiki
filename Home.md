@@ -18,7 +18,7 @@
 * [draw.io](http://draw.io)
 
 ### Fall 2020 Projects
-* [RapidContactTracer](https://github.com/arteezyvo/RapidContactTracer)
-* [San-Angelo-Covid-Stats](https://github.com/katieneely11/San-Angelo-Covid-Stats)
-* [Covid-19 Risk Map](https://github.com/Cmatttt/cs4306-project)
+* [RapidContactTracer](https://github.com/arteezyvo/RapidContactTracer/wiki)
+* [San-Angelo-Covid-Stats](https://github.com/katieneely11/San-Angelo-Covid-Stats/wiki)
+* [Covid-19 Risk Map](https://github.com/Cmatttt/cs4306-project/wiki)
 * [SixFeetPlease](https://github.com/TimeBandit2k/SixFeetPlease/wiki)
