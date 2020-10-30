@@ -12,7 +12,8 @@
    3. Definitions, acronyms, and abbreviations
    4. References
    5. Overview
-2. Current software architecture
+2. Current software architecture<br/>
+   _Explain the existing system (if you do not have, skip)_
 3. Proposed software architecture
    1. Overview
    2. Subsystem decomposition
