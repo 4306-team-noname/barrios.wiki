@@ -18,9 +18,10 @@
    1. Overview
    2. Subsystem decomposition<br/>
       _A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system._
-   3. Hardware/software mapping
+   3. Hardware/software mapping<br/>
       _A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components._
-   4. Persistent data management
+   4. Persistent data management<br/>
+      _A database model such [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or ._
    5. Access control and security
    6. Global software control
    7. Boundary conditions
