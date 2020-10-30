@@ -29,7 +29,7 @@
    7. Boundary conditions<br/>
       _List and describe the boundary conditions: startup, shutdown, and error behavior of the system._
 4. Subsystem services<br/>
-      _UML Class Diagram for each subsystem in 3.2_
+      _UML Class Diagram for each subsystem in 3.ii_
 - Glossary
 
 _Reference._
