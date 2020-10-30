@@ -21,11 +21,15 @@
    3. Hardware/software mapping<br/>
       _A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components._
    4. Persistent data management<br/>
-      _A database model such [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or ._
-   5. Access control and security
-   6. Global software control
-   7. Boundary conditions
-4. Subsystem services
+      _A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/)._
+   5. Access control and security<br/>
+      _ _
+   6. Global software control<br/>
+      _ _
+   7. Boundary conditions<br/>
+      _ _
+4. Subsystem services<br/>
+      _ _
 - Glossary
 
 _Reference._
