@@ -23,13 +23,13 @@
    4. Persistent data management<br/>
       _A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/)._
    5. Access control and security<br/>
-      _ _
+      _Access matrix, which users access which parts of the software._
    6. Global software control<br/>
-      _ _
+      _Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues._
    7. Boundary conditions<br/>
-      _ _
+      _List and describe the boundary conditions: startup, shutdown, and error behavior of the system._
 4. Subsystem services<br/>
-      _ _
+      _UML Class Diagram for each subsystem in 3.2_
 - Glossary
 
 _Reference._
