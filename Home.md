@@ -5,7 +5,7 @@
 * [Iteration 1: Requirements](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-1:-Requirements)
 * [Iteration 2: Design](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-2:-Design)
 * [Iteration 3: RAD and First Implementation](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-3:-RAD-and-First-Implementation)
-* [Iteration 4: Design Document]()
+* [Iteration 4: Design Document](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-4:-Design)
 * [Final Delivery]()
 
 ### UML Reading
