@@ -33,3 +33,4 @@
 - Glossary
 
 _Reference._
+- [SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
