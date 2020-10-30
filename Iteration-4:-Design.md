@@ -14,9 +14,10 @@
    5. Overview
 2. **Current software architecture**<br/>
    _Explain the existing system (if you do not have, skip)_
-3. Proposed software architecture
+3. **Proposed software architecture**
    1. Overview
-   2. Subsystem decomposition
+   2. Subsystem decomposition<br/>
+      _A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system_
    3. Hardware/software mapping
    4. Persistent data management
    5. Access control and security
