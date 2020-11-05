@@ -40,5 +40,8 @@ The audience for the SDD includes the software architect and lead members (liais
       _UML Class Diagram for each subsystem in 3.ii_
 - Glossary
 
+Appendix. Project Plan
+- Project tasks (product backlog) and time needed to implement with a deadline.
+
 _Reference._
 - [SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
