@@ -21,4 +21,4 @@
 * [RapidContactTracer](https://github.com/arteezyvo/RapidContactTracer/wiki)
 * [San-Angelo-Covid-Stats](https://github.com/katieneely11/San-Angelo-Covid-Stats/wiki)
 * [Covid-19 Risk Map](https://github.com/Cmatttt/cs4306-project/wiki)
-* [SixFeetPlease](https://github.com/TimeBandit2k/SixFeetPlease/wiki)
+* [SixFeetPlease](https://github.com/huan161299/cs_4306_social_platform/wiki/Iteration-4:-Design) #(https://github.com/TimeBandit2k/SixFeetPlease/wiki)
