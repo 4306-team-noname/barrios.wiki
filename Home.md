@@ -6,7 +6,7 @@
 * [Iteration 2: Design](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-2:-Design)
 * [Iteration 3: RAD and First Implementation](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-3:-RAD-and-First-Implementation)
 * [Iteration 4: Design Document](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-4:-Design)
-* [Final Delivery]()
+* [Final Delivery](https://github.com/edogdu/software-engineering-2020/wiki/Project-Delivery)
 
 ### UML Reading
 * [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
