@@ -1,8 +1,8 @@
 Here are the steps for the final submission of the projects:
 
-A) First update your wiki pages at your project github area.
+A) First, update your wiki pages at your project GitHub area.
 
-B) The first page at the wiki should give a brief description of the project, team members and information about the course (semester, university, etc.). Then, it should be followed by links to RAD (Iteration 3), RDD (Iteration 4), Installation, and User Manual pages. Each one of these should be a page in wiki. Take the pdf output of these pages as follows and upload to webonline.
+B) The first page at the wiki should give a brief description of the project, team members and information about the course (semester, university, etc.). Then, it should be followed by links to RAD (Iteration 3), RDD (Iteration 4), Installation, and User Manual pages. Each one of these should be a page in wiki. Take the pdf output of these pages as follows and upload to Bb.
 
 1. rad.pdf: Update and revise the original RAD to reflect the final software system
 1. sdd.pdf: Update and revise the original SDD to reflect the final software system.
