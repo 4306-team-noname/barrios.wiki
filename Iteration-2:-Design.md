@@ -12,20 +12,22 @@ Your document needs to include all of the following components.
 3. **Feature List**: Improved list the features from the previous iteration. Identify **key features** of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
 4. **UML Use Case Diagram**: Improved use case model from the previous iterations.
 5. **Key use-cases**: Improved list of key use cases from the previous iteration.
-6. **UML Class diagram(s)**:
+6. **Sequence Diagrams**: Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
+
+7. **Architecture**: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
+* Include an architecture overview paragraph so we can see you have a basic understanding of the components and how they will interact.
+* Include a picture of how your stack will appear in deployment if it is not standard.
+* Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
+* List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
+
+8. **UML Class diagram(s)**:
 * The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
 * You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. Check this reference [design lecture notes](http://pl.cs.jhu.edu/oose/lectures/design.shtml#uml). Give examples and list the features of UML you need to use.
 * The diagram(s) should be reasonably complete in that associations and actions (aka methods) alluded to in the use-cases/storyboards should be shown in the diagram.
 * Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
 * Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
 
-5. **Architecture**: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
-* Include an architecture overview paragraph so we can see you have a basic understanding of the components and how they will interact.
-* Include a picture of how your stack will appear in deployment if it is not standard.
-* Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
-* List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
-
-6. **Initial code**:
+8. **Initial code**:
 * For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
 * If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
 * You are required to have at least something there, including a hundred (or more) lines of original code.
