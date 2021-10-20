@@ -48,6 +48,7 @@ Please add a sentence or two to the wiki under this heading describing your init
 * [JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
 * [UI/UX Sketching Techniques](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
 * [Guide to UI/UX Tools 2020](https://www.karimmuhtar.com/the-definitive-guide-to-different-ux-design-tools-in-2020/)
+* [Design Patterns Tutorial from SourceMaking](https://sourcemaking.com/design_patterns)
 
 _(Adapted from http://pl.cs.jhu.edu/oose/index.shtml)_
 
