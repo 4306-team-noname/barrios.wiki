@@ -17,6 +17,13 @@
 ### UML Tools
 * [draw.io](http://draw.io)
 
+### Fall 2021 Projects
+* [HR Portal App](https://github.com/jmcmillan72/HashRen-Manage/wiki)
+* [Principal LED App](https://github.com/mgrist/CS4306-PrincipalLED/wiki)
+* [Principal LED Mobile App](https://github.com/JulyJun/PrincipleLED/wiki)
+* [COVID Contact Tracer Using RFID](https://github.com/IgnacioFlores1500/RFID-Project/wiki)
+* [Self-Productivity App](https://github.com/ViNguyen3747/Voice-Powered-Self-Productivity-App/wiki)
+
 ### Fall 2020 Projects
 * [RapidContactTracer](https://github.com/arteezyvo/RapidContactTracer/wiki)
 * [San-Angelo-Covid-Stats](https://github.com/katieneely11/San-Angelo-Covid-Stats/wiki)
