@@ -35,6 +35,11 @@ Please add a sentence or two to the wiki under this heading describing your init
 * All members of the group need to be able to have the dev stack stood up on their own development platform.
 * Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
 
+9. **Project Timeline**:
+* Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
+* Make a project timeline chart (using google sheets) to show your project's planning of activities, dependencies, and task assignments. Add a snapshot of it here. Make sure that all task deadlines finish by the end of the semester before project presentation.
+
+
 ### Submission
 
 1. In the **Wiki** pages of the repo, create a page named “**Iteration 2 - Design**”. Submit all requirements (above) in this page.
