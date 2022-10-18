@@ -38,7 +38,7 @@ Please add a sentence or two to the wiki under this heading describing your init
 10. **Project Timeline**:
 * Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
 * Make a project timeline chart (using google sheets) to show your project's planning of activities, dependencies, and task assignments. Add a snapshot of it here. Make sure that all task deadlines finish by the end of the semester before project presentation.
-
+* Include the current snapshot of your project timeline here and also provide a link to your project time (Google Sheets?)
 
 ### Submission
 
