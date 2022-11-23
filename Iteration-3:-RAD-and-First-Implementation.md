@@ -37,7 +37,7 @@
 - [Use Case Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf)
 - [Object/Domain Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/DomainModel-UML_short.pdf)
 - [Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf)
-- [Sommerville's Case Studies](https://iansommerville.com/software-engineering-book/case-studies/)
+- [Sommerville's Case Studies](https://software-engineering-book.com/case-studies/)
 - [User Flow Tools and Templates](https://www.mockplus.com/blog/post/user-flow-tools)
   - Example: [Online (mobile) Shop](https://overflow.io/s/JFYWDY?node=ea0b2b6b)
 
