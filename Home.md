@@ -21,9 +21,9 @@
 * [Donaldson](https://www.donaldson.com/), [Twitter Sentiment Analysis](https://github.com/agarcia169/4306-Donaldson-Project)
 * [Donaldson](https://www.donaldson.com/), [Facebook Sentiment Analysis](https://github.com/soot0-JoshR/Facebook-Sentiment-Analysis-Public/wiki)
 * [Donaldson](https://www.donaldson.com/), [YouTube Sentiment Analysis](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki)
-* [Shannon](https://www.shannon.com/), [Health Mobile App](https://github.com/ccampbell30/CS4036-ShannonApp)
-* [Shannon](https://www.shannon.com/), [5-Bit Codes](https://github.com/rileyArndt/ShannonHealthApp/wiki)
-* [Shannon](https://www.shannon.com/), [HPCS](https://github.com/rickyp51/Shannon-Health-Mobile-App)
+* [Shannon](https://www.shannonhealth.com/), [Health Mobile App](https://github.com/ccampbell30/CS4036-ShannonApp)
+* [Shannon](https://www.shannonhealth.com/), [5-Bit Codes](https://github.com/rileyArndt/ShannonHealthApp/wiki)
+* [Shannon](https://www.shannonhealth.com/), [HPCS](https://github.com/rickyp51/Shannon-Health-Mobile-App)
 
 ### Fall 2021 Projects
 * [HR Portal App](https://github.com/jmcmillan72/HashRen-Manage/wiki)
