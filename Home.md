@@ -17,6 +17,9 @@
 ### UML Tools
 * [draw.io](http://draw.io)
 
+### Tools
+* [GitHub Docs](https://docs.github.com/en/get-started/quickstart)
+
 ### Fall 2022 Projects
 * [Donaldson](https://www.donaldson.com/), [Twitter Sentiment Analysis](https://github.com/agarcia169/4306-Donaldson-Project)
 * [Donaldson](https://www.donaldson.com/), [Facebook Sentiment Analysis](https://github.com/soot0-JoshR/Facebook-Sentiment-Analysis-Public/wiki)
