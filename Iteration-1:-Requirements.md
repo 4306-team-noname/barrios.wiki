@@ -24,6 +24,10 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ![Barrios Dashboard](https://github.com/4306-team-noname/barrios/blob/bdefa35ea7fe4377f71a256f6a6b87d0fb867a91/Dashboard.png)
 
 ## Key Use Cases
-Predictive Modeling: An algorithm, utilizing historical data, will predict outcomes based on new client-entered data.
+Predictive Modeling: An algorithm utilizing historical data will predict outcomes based on new client-entered data.
 
 ## Architecture
+- A browser-based client that uses either a front-end framework or similar library to present an interactive dashboard to users
+- A Python-based webserver to handle incoming client requests and route those requests to the necessary predictive modeling/analytics functions
+- Analysis and predictive modeling algorithms written in Python
+- A SQL database to store historical data and current analysis and modeling (tentative)
