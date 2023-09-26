@@ -26,7 +26,7 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ![](https://github.com/4306-team-noname/barrios/blob/main/Barrios-UML.drawio.png)
 
 ## UI Sketches
-![Barrios Dashboard](https://github.com/4306-team-noname/barrios/blob/bdefa35ea7fe4377f71a256f6a6b87d0fb867a91/Dashboard.png)
+![Barrios Dashboard](https://github.com/4306-team-noname/barrios/blob/03ee520b9e993fbf14153a2455505a6bdd26084a/Dashboard2.png)
 
 ## Key Use Cases
 Predictive Modeling: An algorithm utilizing historical data will predict outcomes based on new client-entered data.
