@@ -32,7 +32,7 @@ Team Noname plans to provide Barrios Technology with a web application that give
 Predictive Modeling: An algorithm utilizing historical data will predict outcomes based on new client-entered data.
 
 ## Architecture
-- A browser-based client that uses either a front-end framework or similar library to present an interactive dashboard to users
-- A Python-based webserver to handle incoming client requests and route those requests to the necessary predictive modeling/analytics functions
-- Analysis and predictive modeling algorithms written in Python
-- A SQL database to store historical data and current analysis and modeling (tentative)
+- A browser-based client that uses [HTMX](https://htmx.org/) or, if necessary, a front-end framework like [Svelte](https://svelte.dev) to present an interactive dashboard to users
+- A Python-based webserver that uses [Sanic](https://sanic.dev/en/) to handle incoming client requests and route those requests to the necessary predictive modeling/analytics functions
+- Analysis and predictive modeling algorithms that use Python libraries like [pandas](https://pandas.pydata.org/), [dask](https://www.dask.org/), and [prophet](https://facebook.github.io/prophet/)
+- Potentially, a SQL database to store historical data and current analysis and modeling.
