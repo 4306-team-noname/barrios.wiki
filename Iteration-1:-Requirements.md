@@ -22,6 +22,6 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ## UI Sketches
 
 ## Key Use Cases
-test test.
+Predictive Modeling: Using both historical and new data, the client will be able to see a projected outcome graphed on the web application.
 
 ## Architecture
