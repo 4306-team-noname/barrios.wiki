@@ -18,7 +18,6 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ## Features
 
 ## UML Use Case Diagrams
-![](file:///C:/Users/cicic/OneDrive/Desktop/bar.svg)
 
 ## UI Sketches
 
