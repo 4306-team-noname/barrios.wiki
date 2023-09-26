@@ -18,7 +18,7 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ## Features
 
 ## UML Use Case Diagrams
-![](Barrios-UML.drawio.png)
+![](https://github.com/4306-team-noname/barrios/blob/main/Barrios-UML.drawio.png)
 
 ## UI Sketches
 ![Barrios Dashboard](https://github.com/4306-team-noname/barrios/blob/bdefa35ea7fe4377f71a256f6a6b87d0fb867a91/Dashboard.png)
