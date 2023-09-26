@@ -16,3 +16,11 @@
 Team Noname plans to provide Barrios Technology with a web application that gives users access to predictive modeling and forecasts based on past ISS consumables data. The application's interface will allow users to upload datasets and view flight plans that include analysis of past outcomes and future predictions.
 
 ## Features
+
+## UML Use Case Diagrams
+
+## UI Sketches
+
+## Key USe Cases
+
+## Architecture
