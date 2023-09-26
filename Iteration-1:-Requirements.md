@@ -22,5 +22,6 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ## UI Sketches
 
 ## Key Use Cases
-test test
+test test.
+
 ## Architecture
