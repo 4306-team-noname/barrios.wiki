@@ -17,6 +17,11 @@ Team Noname plans to provide Barrios Technology with a web application that give
 
 ## Features
 
+- "Dashboard" home page that presents an overview of relevant data
+- Detailed reports on historical usage rates and predictive modeling
+- An upload mechanism that allows the user to update the data that analysis/modeling is based on
+
+
 ## UML Use Case Diagrams
 ![](https://github.com/4306-team-noname/barrios/blob/main/Barrios-UML.drawio.png)
 
