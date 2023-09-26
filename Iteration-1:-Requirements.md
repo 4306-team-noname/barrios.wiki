@@ -20,6 +20,7 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ## UML Use Case Diagrams
 
 ## UI Sketches
+![Barrios Dashboard](https://github.com/4306-team-noname/barrios/blob/f661407b3b13bdce8c1b1498427f5d9c313258a6/Dashboard.png)
 
 ## Key Use Cases
 Predictive Modeling: Using both historical and new data, the client will be able to see a projected outcome graphed on the web application.
