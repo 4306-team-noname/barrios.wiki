@@ -36,3 +36,4 @@ Predictive Modeling: An algorithm utilizing historical data will predict outcome
 - A Python-based webserver that uses [Sanic](https://sanic.dev/en/) to handle incoming client requests and route those requests to the necessary predictive modeling/analytics functions
 - Analysis and predictive modeling algorithms that use Python libraries like [pandas](https://pandas.pydata.org/), [dask](https://www.dask.org/), and [prophet](https://facebook.github.io/prophet/)
 - Potentially, a SQL database to store historical data and current analysis and modeling.
+- Docker containers will be used to deploy the application to a hosting provider for demonstration purposes. The same containers will be provided to the client with instructions for installation.
