@@ -23,5 +23,11 @@ Team Noname plans to provide Barrios Technology with a web application that give
 - REST API that will include:
     - Controller-based routing that will:
         - Accept requests from the browser client
-        - Use request parameters to call methods on analysis and prediction models and coordinate data persistence through services or repositories
+        - Use request parameters to call methods on analysis and prediction models
+        - Coordinate data persistence through services or repositories
         - Respond with either structured JSON data or a hypermedia representation of the data's state
+    - Models that will operate on data provided by the controller via a service or repository
+    - Services/repositories whose only responsibility will be to provide an interface to the persistence infrastructure
+- Database that will provide the ability to:
+    - Store, update and retrieve user-provided datasets
+    - Store, update and retrieve prediction and analysis results 
