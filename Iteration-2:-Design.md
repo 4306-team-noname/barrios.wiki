@@ -14,3 +14,14 @@
 
 ## Vision Statement
 Team Noname plans to provide Barrios Technology with a web application that gives users access to predictive modeling and forecasts based on past ISS consumables data. The application's interface will allow users to update past consumables data and view a dashboard that includes analysis of past outcomes and future predictions.
+
+## Features
+- Interactive dashboard that will include:
+    - A high-level overview of all current analyses and predictions
+    - The ability to upload updated datasets for adjusted analyses and predictions
+    - Detailed views of usage analysis, resupply predictions, and a detailed flight plan
+- REST API that will include:
+    - Controller-based routing that will:
+        - Accept requests from the browser client
+        - Use request parameters to call methods on analysis and prediction models and coordinate data persistence through services or repositories
+        - Respond with either structured JSON data or a hypermedia representation of the data's state
