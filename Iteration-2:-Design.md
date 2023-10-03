@@ -40,5 +40,10 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/021750e9d6aa0ee4481765b1c7cc572982cc91c5/Barrios_UploadSequence_Scaled_NoBG.drawio.png)
 
 ## Architecture
+The Barrios analytics application will follow a server/client model with a Hypermedia/REST API (i.e., server endpoints respond with HTML fragments rather than JSON. This approach should simplify the client's development in that it will restrict the application state to the server. More advanced, "single-page application" style interactivity will be achieved by using [HTMX](https://htmx.org).
 
-### Overview
+The server will be implemented using the [Sanic](https://sanic.dev] framework. Sanic is a "minimalist" HTTP server framework written in Python that will allow the team to organize the code in whatever form necessary without the need to adhere to a framework's choice of architecture. While this may require some additional code, our hope is that the effort saved by reducing front-end complexity can be devoted to crafting the server architecture.
+
+The server's architecture will be modeled following a mixed approach that follows aspects of model-view-controller (MVC) and some aspects of layered approach. The outer, or topmost layer, will be the controllers, which will respond to HTTP messages sent to various routes as dictated by UI functionality. Those controllers will call methods on services to coordinate data persistence/retrieval from repositories and instantiation of/communication with models. Models will either represent optimized/forecast data or act as the implementation of various analytics methods. Finally, at the infrastructure level, repositories will act as interfaces to databases — implementations of which will serve to communicate with their own specific database drivers — allowing the developers to accommodate different database engines, depending on the client's needs or on the current needs of the development process. 
+
+### Architecture Overview
