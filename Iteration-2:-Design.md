@@ -33,4 +33,4 @@ Team Noname plans to provide Barrios Technology with a web application that give
     - Store, update and retrieve prediction and analysis results
 
 ## Use Case Diagram
-![Use Case Diagram](https://github.com/4306-team-noname/barrios/blob/fa98f6a1d2c1835c8acb89777753d1109df7fdf3/Iteration2_UseCaseDiagram.png)
+![Use Case Diagram](https://github.com/4306-team-noname/barrios/blob/750ef0c0ab5d451f386da2a90ad60e5497584dc7/Iteration2_UseCaseDiagram_BoGrid.png)
