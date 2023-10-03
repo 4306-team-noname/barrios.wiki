@@ -37,7 +37,7 @@ Team Noname plans to provide Barrios Technology with a web application that give
 
 ## Sequence Diagrams
 ### Data Upload
-![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/8f132cab4fef281b60f37d06e50c4a57713fb2e6/Barrios_UploadSequence_Scaled.drawio.png)
+![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/021750e9d6aa0ee4481765b1c7cc572982cc91c5/Barrios_UploadSequence_Scaled_NoBG.drawio.png)
 
 ## Architecture
 
