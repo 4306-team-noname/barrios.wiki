@@ -30,4 +30,7 @@ Team Noname plans to provide Barrios Technology with a web application that give
     - Services/repositories whose only responsibility will be to provide an interface to the persistence infrastructure
 - Database that will provide the ability to:
     - Store, update and retrieve user-provided datasets
-    - Store, update and retrieve prediction and analysis results 
+    - Store, update and retrieve prediction and analysis results
+
+## Use Case Diagram
+![Use Case Diagram](https://github.com/4306-team-noname/barrios/blob/fa98f6a1d2c1835c8acb89777753d1109df7fdf3/Iteration2_UseCaseDiagram.png)
