@@ -34,3 +34,9 @@ Team Noname plans to provide Barrios Technology with a web application that give
 
 ## Use Case Diagram
 ![Use Case Diagram](https://github.com/4306-team-noname/barrios/blob/750ef0c0ab5d451f386da2a90ad60e5497584dc7/Iteration2_UseCaseDiagram_BoGrid.png)
+
+## Sequence Diagrams
+
+## Architecture
+
+### Overview
