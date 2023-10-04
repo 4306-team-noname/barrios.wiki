@@ -36,6 +36,9 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ![Use Case Diagram](https://github.com/4306-team-noname/barrios/blob/750ef0c0ab5d451f386da2a90ad60e5497584dc7/Iteration2_UseCaseDiagram_BoGrid.png)
 
 ## Sequence Diagrams
+### User Signup
+![User signup sequence diagram](https://github.com/4306-team-noname/barrios/blob/dc33ef5927b4a0771459807d9271cb81a9f38024/Barrios_SignupSequence.drawio.png)
+
 ### Data Upload
 ![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/7fcf92086ba9de43db73a8fe76115a43b30018a5/Barrios_UploadSequence_v2.drawio.png)
 
