@@ -61,4 +61,4 @@ Models will either represent optimized/forecast data or act as the implementatio
 
 [Project Timeline on Google Sheets](https://docs.google.com/spreadsheets/d/161FYMxLIwMqa9oOQiDOJYrPKWYHhVnEsB5ZRNzuA-Mg/edit?usp=sharing)
 
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRbyXOv4JmrxV1tDERT2COt4J8PqBjppOxkKxVoSuZ5D283n5ir8QM3nOp6CKjH3PD_TXdoX7cSDgTD/pubhtml?gid=1523850734&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
+![Project Timeline on Google Sheets](https://github.com/4306-team-noname/barrios/blob/16645fcf9f9009fe1d5a70dc2df2436c4207bcc2/assets/ProjectTimeline_10-05-2023.png)
