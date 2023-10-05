@@ -54,3 +54,11 @@ Models will either represent optimized/forecast data or act as the implementatio
 [Pandas](https://pandas.pydata.org/), [Dask](https://www.dask.org/), and [Numpy](https://numpy.org/) will be used to explore, analyze and clean user data and to extract the necessary values for analysis. Services may also use these libraries to transform repository data for modeling functions.
 
 ### Architecture Overview
+
+## Project Timeline
+
+[GitHub Project Roadmap](https://github.com/orgs/4306-team-noname/projects/1/views/1)
+
+[Project Timeline on Google Sheets](https://docs.google.com/spreadsheets/d/161FYMxLIwMqa9oOQiDOJYrPKWYHhVnEsB5ZRNzuA-Mg/edit?usp=sharing)
+
+<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRbyXOv4JmrxV1tDERT2COt4J8PqBjppOxkKxVoSuZ5D283n5ir8QM3nOp6CKjH3PD_TXdoX7cSDgTD/pubhtml?gid=1523850734&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
