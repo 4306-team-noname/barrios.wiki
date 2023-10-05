@@ -59,6 +59,4 @@ Models will either represent optimized/forecast data or act as the implementatio
 
 [GitHub Project Roadmap](https://github.com/orgs/4306-team-noname/projects/1/views/1)
 
-[Project Timeline on Google Sheets](https://docs.google.com/spreadsheets/d/161FYMxLIwMqa9oOQiDOJYrPKWYHhVnEsB5ZRNzuA-Mg/edit?usp=sharing)
-
-![Project Timeline on Google Sheets](https://github.com/4306-team-noname/barrios/blob/eebab180bc7ff1c8ab493a134392fd6fbfffdecf/assets/ProjectTimeline_10-05-2023_Larger.png)
+![Project Roadmap Screenshot](https://github.com/4306-team-noname/barrios/blob/c54d1446aac4f6b989154ca37d3a268baf87d79c/assets/Barrios_Roadmap.png)
