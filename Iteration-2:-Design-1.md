@@ -54,7 +54,7 @@ Models will either represent optimized/forecast data or act as the implementatio
 [Pandas](https://pandas.pydata.org/), [Dask](https://www.dask.org/), and [Numpy](https://numpy.org/) will be used to explore, analyze and clean user data and to extract the necessary values for analysis. Services may also use these libraries to transform repository data for modeling functions.
 
 ### Architecture Overview
-![Barrios System Diagram](https://github.com/4306-team-noname/barrios/blob/431b4b8b1fa3017534a7224762525777c6c48096/assets/Barrios_SystemDiagram.drawio.png)
+![Barrios System Diagram](https://github.com/4306-team-noname/barrios/blob/d0ff23f9502a364132f3ac0f45f761363a2e080e/assets/Barrios_SystemDiagram2.drawio.png)
 
 ## Project Timeline
 
