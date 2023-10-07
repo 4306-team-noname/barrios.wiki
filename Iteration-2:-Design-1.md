@@ -33,14 +33,14 @@ Team Noname plans to provide Barrios Technology with a web application that give
     - Store, update and retrieve prediction and analysis results
 
 ## Use Case Diagram
-![Use Case Diagram](https://github.com/4306-team-noname/barrios/blob/750ef0c0ab5d451f386da2a90ad60e5497584dc7/Iteration2_UseCaseDiagram_BoGrid.png)
+[![Use Case Diagram](https://github.com/4306-team-noname/barrios/blob/750ef0c0ab5d451f386da2a90ad60e5497584dc7/Iteration2_UseCaseDiagram_BoGrid.png)](https://github.com/4306-team-noname/barrios/blob/750ef0c0ab5d451f386da2a90ad60e5497584dc7/Iteration2_UseCaseDiagram_BoGrid.png)
 
 ## Sequence Diagrams
 ### User Signup
-![User signup sequence diagram](https://github.com/4306-team-noname/barrios/blob/dc33ef5927b4a0771459807d9271cb81a9f38024/Barrios_SignupSequence.drawio.png)
+[![User signup sequence diagram](https://github.com/4306-team-noname/barrios/blob/dc33ef5927b4a0771459807d9271cb81a9f38024/Barrios_SignupSequence.drawio.png)](https://github.com/4306-team-noname/barrios/blob/dc33ef5927b4a0771459807d9271cb81a9f38024/Barrios_SignupSequence.drawio.png)
 
 ### Data Upload
-![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/7fcf92086ba9de43db73a8fe76115a43b30018a5/Barrios_UploadSequence_v2.drawio.png)
+[![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/7fcf92086ba9de43db73a8fe76115a43b30018a5/Barrios_UploadSequence_v2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/7fcf92086ba9de43db73a8fe76115a43b30018a5/Barrios_UploadSequence_v2.drawio.png)
 
 ## Architecture
 The Barrios analytics application will follow a server/client model with a Hypermedia/REST API (i.e., server endpoints respond with HTML fragments rather than JSON. This approach should simplify the client's development in that it will restrict the application state to the server. More advanced, "single-page application" style interactivity will be achieved by using [HTMX](https://htmx.org).
@@ -54,7 +54,7 @@ Models will either represent optimized/forecast data or act as the implementatio
 [Pandas](https://pandas.pydata.org/), [Dask](https://www.dask.org/), and [Numpy](https://numpy.org/) will be used to explore, analyze and clean user data and to extract the necessary values for analysis. Services may also use these libraries to transform repository data for modeling functions.
 
 ### Architecture Overview
-![Barrios System Diagram](https://github.com/4306-team-noname/barrios/blob/d0ff23f9502a364132f3ac0f45f761363a2e080e/assets/Barrios_SystemDiagram2.drawio.png)
+[![Barrios System Diagram](https://github.com/4306-team-noname/barrios/blob/d0ff23f9502a364132f3ac0f45f761363a2e080e/assets/Barrios_SystemDiagram2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/d0ff23f9502a364132f3ac0f45f761363a2e080e/assets/Barrios_SystemDiagram2.drawio.png)
 
 ## Project Timeline
 
