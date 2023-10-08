@@ -34,7 +34,10 @@ Team Noname plans to provide Barrios Technology with a web application that give
 
 ## Use Cases
 ### File Upload
-[![File Upload Usecase](https://github.com/4306-team-noname/barrios/blob/6c2a4d08f375c992cdf330fc82db007c673fd029/assets/Barrios-FileUploadUseCase_larger.drawio.png)](https://github.com/4306-team-noname/barrios/blob/6c2a4d08f375c992cdf330fc82db007c673fd029/assets/Barrios-FileUploadUseCase_larger.drawio.png)
+[![File Upload Usecase](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)
+
+### Request Analysis
+[![Analysis Request Use Case](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)
 
 ## Sequence Diagrams
 ### User Signup
