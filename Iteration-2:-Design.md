@@ -60,6 +60,7 @@ Models will either represent optimized, forecast, or analysis data or act as the
 ### Domain Classes
 [![Domain Classes](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Misc.drawio.png)](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Misc.drawio.png)
 ### Service Classes
+Service classes, such as controllers, services, and repositories, will be implemented using basic dependency injection. As such, their relationships are modeled as dependencies.
 #### User Service
 [![User Service Classes](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Users.drawio.png)](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Users.drawio.png)
 #### Analysis Service
