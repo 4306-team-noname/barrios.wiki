@@ -46,6 +46,9 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ### Data Upload
 [![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/7fcf92086ba9de43db73a8fe76115a43b30018a5/Barrios_UploadSequence_v2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/7fcf92086ba9de43db73a8fe76115a43b30018a5/Barrios_UploadSequence_v2.drawio.png)
 
+### User Management
+[![User management use case](https://github.com/4306-team-noname/barrios/blob/4665087bdb4222f3bde2f6f19af24df5ae57eb1d/assets/Barrios-AuthorizationUseCase.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4665087bdb4222f3bde2f6f19af24df5ae57eb1d/assets/Barrios-AuthorizationUseCase.drawio.png) 
+
 ## Architecture
 The Barrios analytics application will follow a server/client model with a Hypermedia/REST API (i.e., server endpoints respond with HTML fragments rather than JSON. This approach should simplify the client development by restricting the application state to the server. More advanced, "single-page application" style interactivity will be achieved by using [HTMX](https://htmx.org).
 
