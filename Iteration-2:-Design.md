@@ -43,11 +43,8 @@ Team Noname plans to provide Barrios Technology with a web application that give
 [![User management use case](https://github.com/4306-team-noname/barrios/blob/4665087bdb4222f3bde2f6f19af24df5ae57eb1d/assets/Barrios-AuthorizationUseCase.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4665087bdb4222f3bde2f6f19af24df5ae57eb1d/assets/Barrios-AuthorizationUseCase.drawio.png) 
 
 ## Sequence Diagrams
-### User Signup
-[![User signup sequence diagram](https://github.com/4306-team-noname/barrios/blob/dc33ef5927b4a0771459807d9271cb81a9f38024/Barrios_SignupSequence.drawio.png)](https://github.com/4306-team-noname/barrios/blob/dc33ef5927b4a0771459807d9271cb81a9f38024/Barrios_SignupSequence.drawio.png)
-
 ### Data Upload
-[![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/7fcf92086ba9de43db73a8fe76115a43b30018a5/Barrios_UploadSequence_v2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/7fcf92086ba9de43db73a8fe76115a43b30018a5/Barrios_UploadSequence_v2.drawio.png)
+[![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/18c1477ee5658f541897d4246be2db5944ce1cc1/assets/Barrios_UploadSequence2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/18c1477ee5658f541897d4246be2db5944ce1cc1/assets/Barrios_UploadSequence2.drawio.png)
 
 ## Architecture
 The Barrios analytics application will follow a server/client model with a Hypermedia/REST API (i.e., server endpoints respond with HTML fragments rather than JSON. This approach should simplify the client development by restricting the application state to the server. More advanced, "single-page application" style interactivity will be achieved by using [HTMX](https://htmx.org).
