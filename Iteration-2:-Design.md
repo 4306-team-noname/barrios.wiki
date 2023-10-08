@@ -60,6 +60,8 @@ Models will either represent optimized, forecast, or analysis data or act as the
 ### Domain Classes
 Domain classes are the base components of the system. Most of them, for example, `User` and `File`, represent application data and have no methods. Some, such as the `Analyzer` classes, only exist to run analyses of a specific type and generate various `Analysis` classes. The `Result` class represents an operation's outcome and will assist in consistent error handling across the application.
 
+Both `Analysis` and `Analyzer` classes are interfaces to be realized by the implementations shown in the diagram.
+
 [![Domain Classes](https://github.com/4306-team-noname/barrios/blob/2989022ea00685d260ac1f9974ebd928f7affb39/assets/Barrios-ClassDiagrams-AnalysisClasses2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/2989022ea00685d260ac1f9974ebd928f7affb39/assets/Barrios-ClassDiagrams-AnalysisClasses2.drawio.png)
 ### Service Classes
 Service classes, such as controllers, services, and repositories, will be implemented using basic dependency injection. As such, their relationships are modeled as dependencies.
