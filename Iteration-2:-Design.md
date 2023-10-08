@@ -56,6 +56,16 @@ Models will either represent optimized, forecast, or analysis data or act as the
 ### Architecture Overview
 [![Barrios System Diagram](https://github.com/4306-team-noname/barrios/blob/5450e41bfe3c75df547fed2a5a8ad2745ffcfa32/assets/Barrios_SystemDiagram3.drawio.png)](https://github.com/4306-team-noname/barrios/blob/5450e41bfe3c75df547fed2a5a8ad2745ffcfa32/assets/Barrios_SystemDiagram3.drawio.png)
 
+## Class Diagrams
+### Domain Classes
+[![Domain Classes](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Misc.drawio.png)](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Misc.drawio.png)
+### Service Classes
+#### User Service
+[![User Service Classes](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Users.drawio.png)](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Users.drawio.png)
+#### Analysis Service
+[![Analysis Classes](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Analysis.drawio.png)](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Analysis.drawio.png)
+### Data Service
+[![User Data Service Classes](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-UserData.drawio.png)](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-UserData.drawio.png)
 ## Project Timeline
 
 [GitHub Project Roadmap](https://github.com/orgs/4306-team-noname/projects/1/views/1)
