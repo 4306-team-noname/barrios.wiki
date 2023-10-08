@@ -32,6 +32,9 @@ Team Noname plans to provide Barrios Technology with a web application that give
     - Store, update and retrieve user-provided datasets
     - Store, update and retrieve prediction and analysis results
 
+### Extended Features
+- Ability to choose from multiple analysis methods
+
 ## Use Cases
 ### File Upload
 [![File Upload Usecase](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)
@@ -42,9 +45,19 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ### User Management
 [![User management use case](https://github.com/4306-team-noname/barrios/blob/4665087bdb4222f3bde2f6f19af24df5ae57eb1d/assets/Barrios-AuthorizationUseCase.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4665087bdb4222f3bde2f6f19af24df5ae57eb1d/assets/Barrios-AuthorizationUseCase.drawio.png) 
 
+## Key Use Cases
+- Upload Barrios user data
+- Retrieve stored user data
+- View accuracy analysis, forecasting, and optimization with graphical charts
+- Retrieve and view past analyses
+- Manage users and user roles
+
 ## Sequence Diagrams
 ### Data Upload
 [![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/18c1477ee5658f541897d4246be2db5944ce1cc1/assets/Barrios_UploadSequence2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/18c1477ee5658f541897d4246be2db5944ce1cc1/assets/Barrios_UploadSequence2.drawio.png)
+
+### User Signup
+[![User Signup Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/910660a8ddab5b50234583a6dc8d643e853364ed/assets/Barrios_SignupSequence2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/910660a8ddab5b50234583a6dc8d643e853364ed/assets/Barrios_SignupSequence2.drawio.png)
 
 ## Architecture
 The Barrios analytics application will follow a server/client model with a Hypermedia/REST API (i.e., server endpoints respond with HTML fragments rather than JSON. This approach should simplify the client development by restricting the application state to the server. More advanced, "single-page application" style interactivity will be achieved by using [HTMX](https://htmx.org).
