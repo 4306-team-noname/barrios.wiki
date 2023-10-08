@@ -32,8 +32,9 @@ Team Noname plans to provide Barrios Technology with a web application that give
     - Store, update and retrieve user-provided datasets
     - Store, update and retrieve prediction and analysis results
 
-## Use Case Diagram
-[![Use Case Diagram](https://github.com/4306-team-noname/barrios/blob/750ef0c0ab5d451f386da2a90ad60e5497584dc7/Iteration2_UseCaseDiagram_BoGrid.png)](https://github.com/4306-team-noname/barrios/blob/750ef0c0ab5d451f386da2a90ad60e5497584dc7/Iteration2_UseCaseDiagram_BoGrid.png)
+## Use Cases
+### File Upload
+[![File Upload Usecase](https://github.com/4306-team-noname/barrios/blob/d48ac48940b2dad2bd7d208b2d2cb04157a9334d/assets/Barrios-FileUploadUseCase.drawio.png)](https://github.com/4306-team-noname/barrios/blob/d48ac48940b2dad2bd7d208b2d2cb04157a9334d/assets/Barrios-FileUploadUseCase.drawio.png)
 
 ## Sequence Diagrams
 ### User Signup
