@@ -56,6 +56,9 @@ Models will either represent optimized, forecast, or analysis data or act as the
 ### Architecture Overview
 [![Barrios System Diagram](https://github.com/4306-team-noname/barrios/blob/5450e41bfe3c75df547fed2a5a8ad2745ffcfa32/assets/Barrios_SystemDiagram3.drawio.png)](https://github.com/4306-team-noname/barrios/blob/5450e41bfe3c75df547fed2a5a8ad2745ffcfa32/assets/Barrios_SystemDiagram3.drawio.png)
 
+### Deployment Diagram
+[![Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/afe8b208b6b31766e90a8f423dda54337c3c96c9/assets/Barrios-DeploymentDiagram.drawio.png)](https://github.com/4306-team-noname/barrios/blob/afe8b208b6b31766e90a8f423dda54337c3c96c9/assets/Barrios-DeploymentDiagram.drawio.png)
+
 ## Class Diagrams
 ### Domain Classes
 Domain classes are the base components of the system. Most of them, for example, `User` and `File`, represent application data and have no methods. Some, such as the `Analyzer` classes, only exist to run analyses of a specific type and generate various `Analysis` classes. The `Result` class represents an operation's outcome and will assist in consistent error handling across the application.
