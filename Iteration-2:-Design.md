@@ -44,6 +44,8 @@ Team Noname plans to provide Barrios Technology with a web application that give
 
 [![Flight Plan](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/FlightPlan.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/FlightPlan.png)
 
+[![Upload Data](https://github.com/4306-team-noname/barrios/blob/8662b4d7346404e5b0a1e10318412d4e02c54036/assets/Upload.png)](https://github.com/4306-team-noname/barrios/blob/8662b4d7346404e5b0a1e10318412d4e02c54036/assets/Upload.png)
+
 ## Use Cases
 ### File Upload
 [![File Upload Usecase](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)
