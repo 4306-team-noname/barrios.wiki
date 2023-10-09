@@ -48,13 +48,13 @@ Team Noname plans to provide Barrios Technology with a web application that give
 
 ## Use Cases
 ### File Upload
-[![File Upload Usecase](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)](https://github.com/4306-team-noname/barrios/blob/666b770fecc042f22a44eeed09061e9f494807d6/assets/Barrios-FileUploadUseCase3.drawio.png)
+[![File Upload Usecase](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-FileUploadUseCase.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-FileUploadUseCase.drawio.png)
 
 ### Request Analysis
-[![Analysis Request Use Case](https://github.com/4306-team-noname/barrios/blob/b53c08fc84925001670a2666d47eca3773aa6635/assets/Barrios-AnalysisRequestUseCase2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/b53c08fc84925001670a2666d47eca3773aa6635/assets/Barrios-AnalysisRequestUseCase2.drawio.png)
+[![Analysis Request Use Case](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-AnalysisRequestUseCase.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-AnalysisRequestUseCase.drawio.png)
 
 ### User Management
-[![User management use case](https://github.com/4306-team-noname/barrios/blob/4665087bdb4222f3bde2f6f19af24df5ae57eb1d/assets/Barrios-AuthorizationUseCase.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4665087bdb4222f3bde2f6f19af24df5ae57eb1d/assets/Barrios-AuthorizationUseCase.drawio.png) 
+[![User management use case](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-AuthorizationUseCase.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-AuthorizationUseCase.drawio.png) 
 
 ## Key Use Cases
 - Upload Barrios user data
@@ -66,11 +66,11 @@ Team Noname plans to provide Barrios Technology with a web application that give
 ## Sequence Diagrams
 ### Data Upload
 <div style="background-color: #000000;">
-[![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/18c1477ee5658f541897d4246be2db5944ce1cc1/assets/Barrios_UploadSequence2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/18c1477ee5658f541897d4246be2db5944ce1cc1/assets/Barrios_UploadSequence2.drawio.png)
+[![Data Upload Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios_UploadSequence.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios_UploadSequence.drawio.png)
 </div>
 
 ### User Signup
-[![User Signup Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/910660a8ddab5b50234583a6dc8d643e853364ed/assets/Barrios_SignupSequence2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/910660a8ddab5b50234583a6dc8d643e853364ed/assets/Barrios_SignupSequence2.drawio.png)
+[![User Signup Sequence Diagram](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios_SignupSequence.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios_SignupSequence.drawio.png)
 
 ## Architecture
 The Barrios analytics application will follow a server/client model with a Hypermedia/REST API (i.e., server endpoints respond with HTML fragments rather than JSON. This approach should simplify the client development by restricting the application state to the server. More advanced, "single-page application" style interactivity will be achieved by using [HTMX](https://htmx.org).
@@ -84,10 +84,10 @@ Models will either represent optimized, forecast, or analysis data or act as the
 [Pandas](https://pandas.pydata.org/), [Dask](https://www.dask.org/), and [Numpy](https://numpy.org/) will be used to explore, analyze and clean user data and to extract the necessary values for analysis. Services may also use these libraries to transform persisted data for modeling functions.
 
 ### Architecture Overview
-[![Barrios System Diagram](https://github.com/4306-team-noname/barrios/blob/d27493b93c176d332d9a9103f4d53fe7a0976166/assets/Barrios_SystemDiagram_Enlarged.drawio.png)](https://github.com/4306-team-noname/barrios/blob/d27493b93c176d332d9a9103f4d53fe7a0976166/assets/Barrios_SystemDiagram_Enlarged.drawio.png)
+[![Barrios System Diagram](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios_SystemDiagram.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios_SystemDiagram.drawio.png)
 
 ### Deployment Diagram
-[![Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/afe8b208b6b31766e90a8f423dda54337c3c96c9/assets/Barrios-DeploymentDiagram.drawio.png)](https://github.com/4306-team-noname/barrios/blob/afe8b208b6b31766e90a8f423dda54337c3c96c9/assets/Barrios-DeploymentDiagram.drawio.png)
+[![Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-DeploymentDiagram.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-DeploymentDiagram.drawio.png)
 
 ## Class Diagrams
 ### Domain Classes
@@ -95,15 +95,15 @@ Domain classes are the base components of the system. Most of them, for example,
 
 Both `Analysis` and `Analyzer` classes are interfaces to be realized by the implementations shown in the diagram.
 
-[![Domain Classes](https://github.com/4306-team-noname/barrios/blob/2989022ea00685d260ac1f9974ebd928f7affb39/assets/Barrios-ClassDiagrams-AnalysisClasses2.drawio.png)](https://github.com/4306-team-noname/barrios/blob/2989022ea00685d260ac1f9974ebd928f7affb39/assets/Barrios-ClassDiagrams-AnalysisClasses2.drawio.png)
+[![Domain Classes](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-AnalysisClasses.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-AnalysisClasses.drawio.png)
 ### Service Classes
 Service classes, such as controllers, services, and repositories, will be implemented using basic dependency injection. As such, their relationships are modeled as dependencies.
 #### User Service
-[![User Service Classes](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Users.drawio.png)](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Users.drawio.png)
+[![User Service Classes](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-ClassDiagrams-Users.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-ClassDiagrams-Users.drawio.png)
 #### Analysis Service
-[![Analysis Classes](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Analysis.drawio.png)](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-Analysis.drawio.png)
+[![Analysis Classes](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-ClassDiagrams-Analysis.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-ClassDiagrams-Analysis.drawio.png)
 ### Data Service
-[![User Data Service Classes](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-UserData.drawio.png)](https://github.com/4306-team-noname/barrios/blob/971af10e5be31b97abe45fb8aef4a4eea4e25a8f/assets/Barrios-ClassDiagrams-UserData.drawio.png)
+[![User Data Service Classes](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-ClassDiagrams-UserData.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-ClassDiagrams-UserData.drawio.png)
 ## Project Timeline
 
 [GitHub Project Roadmap](https://github.com/orgs/4306-team-noname/projects/1/views/1)
