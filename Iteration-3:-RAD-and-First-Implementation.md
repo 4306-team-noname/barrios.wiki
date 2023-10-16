@@ -105,6 +105,9 @@ __File Upload Scenario__
 
 ![Data upload flow diagram](https://github.com/4306-team-noname/barrios/blob/65c3d667876cd078c86b05a137fe522b17b2f89c/assets/Iteration3/Barrios-FileUploadFlow.drawio.png)
 
+__Request Analysis Scenario__
+![Analysis request flow diagram](https://github.com/4306-team-noname/barrios/blob/9b7aabe013affb8c1214cbd4b8d610b680ab6c3f/assets/Iteration3/Barrios-AnalysisFlowDiagram.png)
+
 #### b. Use case model
 
 #### c. Object model
