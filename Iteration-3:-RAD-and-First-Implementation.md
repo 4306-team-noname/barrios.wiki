@@ -9,9 +9,8 @@ The system encompasses secure data input and transport via HTTP, data storage in
 ### iii. Objectives and success criteria of the project
 
 ### iv. Definitions, acronyms, and abbreviations
-__ISS__: International Space Station
-
-__IMS__: Inventory Management System
+- __ISS__: International Space Station
+- __IMS__: Inventory Management System
 
 ### v. References
 - [Emmett](https://emmett.sh/docs/2.2.x): A "full-stack" web framework written in Python
