@@ -14,15 +14,11 @@ __ISS__: International Space Station
 __IMS__: Inventory Management System
 
 ### v. References
-[Emmett](https://emmett.sh/docs/2.2.x): A "full-stack" web framework written in Python
-
-[HTMX](https://htmx.org/docs/): A client-side JavaScript library that enhances HTML for easy communication with the server
-
-[PostgreSQL](https://www.postgresql.org/docs/): A relational SQL database
-
-[Pandas](https://pandas.pydata.org/docs/user_guide/index.html): A Python library for exploring and manipulating tabular data
-
-[Prophet](https://facebook.github.io/prophet/docs/quick_start.html): A forecasting algorithm
+- [Emmett](https://emmett.sh/docs/2.2.x): A "full-stack" web framework written in Python
+- [HTMX](https://htmx.org/docs/): A client-side JavaScript library that enhances HTML for easy communication with the server
+- [PostgreSQL](https://www.postgresql.org/docs/): A relational SQL database
+- [Pandas](https://pandas.pydata.org/docs/user_guide/index.html): A Python library for exploring and manipulating tabular data
+- [Prophet](https://facebook.github.io/prophet/docs/quick_start.html): A forecasting algorithm
 
 ### vi. Overview
 
