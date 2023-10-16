@@ -13,10 +13,10 @@ __ISS__: International Space Station
 __IMS__: Inventory Management System
 
 ### v. References
-__[Emmett](https://emmett.sh/docs/2.2.x)__:
-__[PostgreSQL](https://www.postgresql.org/docs/)__:
-__[Pandas](https://pandas.pydata.org/docs/user_guide/index.html)__:
-__[Prophet](https://facebook.github.io/prophet/docs/quick_start.html)__:
+__[Emmett](https://emmett.sh/docs/2.2.x)__:  
+__[PostgreSQL](https://www.postgresql.org/docs/)__:  
+__[Pandas](https://pandas.pydata.org/docs/user_guide/index.html)__:  
+__[Prophet](https://facebook.github.io/prophet/docs/quick_start.html)__:  
 
 ### vi. Overview
 
