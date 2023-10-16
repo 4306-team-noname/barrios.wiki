@@ -97,6 +97,10 @@ __Server performance:__
 
 #### a. Scenarios
 
+__User Login__
+
+[User login flow diagram](https://github.com/4306-team-noname/barrios/blob/5d09635a9bbd1e730a2a3b7c23f46352e67ce8b9/assets/Iteration3/Barrios-SigninFlow.png)
+
 #### b. Use case model
 
 #### c. Object model
