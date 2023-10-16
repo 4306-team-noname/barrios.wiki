@@ -21,14 +21,19 @@ The system encompasses secure data input and transport via HTTP, data storage in
 - [Prophet](https://facebook.github.io/prophet/docs/quick_start.html): A forecasting algorithm
 
 ### vi. Overview
-The ISS analysis tool will be a web application that allows users to upload data
+The ISS analysis tool will give Barrios analysts the ability to quickly transform user-provided data into three types of analysis: prior prediction accuracy assessment, logistics optimization, and predictive modeling.
+
 ## Current System
+The current system is a simplified approach based on the requirements defined in [iteration 2](https://github.com/4306-team-noname/barrios/wiki/Iteration-2:-Design). With this iteration, the code's focus is basic file upload and user data persistence. Additional work is underway to prototype predictive modeling, optimization, and accuracy analysis functionality that will be integrated into the application during a future iteration.
 
 ## Proposed System
-
+The proposed system will use an HTTP server framework named [Emmett](https://emmett.sh) to facilitate a basic Model-View-Controller application structure. With this structure, controllers will respond to HTTP requests and coordinate 
 ### i. Overview
 
 ### ii. Functional Requirements
+- Data upload, validation, and persistence functionality
+- Accuracy analysis, logistics optimization, and predictive modeling algorithms
+- Intuitive and aesthetically pleasing user interface
 
 ### iii. Non-functional requirements
 
