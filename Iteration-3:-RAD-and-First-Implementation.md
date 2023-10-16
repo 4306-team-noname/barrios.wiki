@@ -38,18 +38,56 @@ The proposed system will use an HTTP server framework named [Emmett](https://emm
 ### iii. Non-functional requirements
 
 #### a. Usability
+__Interface:__
+
+The web application should have an intuitive and appealing user interface that works on various screen sizes.
+
+__User management:__
+
+Administrators should be able to create additional users with different levels of access.
+
+__Account management:__
+
+Users should be able to log in, log out, and reset their passwords.
+
+__Ease of use:__
+
+Users should be able to upload and verify data in a straightforward and intuitive way. Additionally, users should be able to view analyses in a high-level overview and have access to more detailed views of each analysis.
+
 
 #### b. Reliability
 
+__Data:__
+
+User data should be persisted to the appropriate database table and stored as a redundant flat file on the filesystem.
+
 #### c. Performance
 
+__Client performance:__
+
+- Consideration for browser performance and interface response times should be paramount. Undue amounts of JavaScript should be avoided.
+- The display of large amounts of tabular data should be approached iteratively — using pagination or "infinite scrolling" to load smaller subsets of the data at a time.
+- Visualizations should be lightweight.
+
+__Server performance:__
+
+- Persistence of user data should be fast, especially in the face of multi-gigabyte source uploads. 
+- Analysis functions should take every measure to perform as quickly as possible.
+
 #### d. Supportability
+- The application will be easy to use on any modern web browser.
+- Documentation of the underlying application code and application deployment guidance will be provided.
 
 #### e. Implementation
+- Must work well in all modern browsers.
 
 #### f. Interface
+- The interface should be responsive.
+- The interface should look good and communicate intention.
 
 #### g. Packaging
+- The system will be deployed to cloud-based infrastructure using a containerized environment for the server.
+- Could infrastructure must include a PostgreSQL database.
 
 #### h. Legal
 
