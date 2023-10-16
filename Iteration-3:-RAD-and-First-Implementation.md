@@ -40,26 +40,26 @@ The proposed system will use an HTTP server framework named [Emmett](https://emm
 #### a. Usability
 __Interface:__
 
-The web application should have an intuitive and appealing user interface that works on various screen sizes.
+- The web application should have an intuitive and appealing user interface that works on various screen sizes.
 
 __User management:__
 
-Administrators should be able to create additional users with different levels of access.
+- Administrators should be able to create additional users with different levels of access.
 
 __Account management:__
 
-Users should be able to log in, log out, and reset their passwords.
+- Users should be able to log in, log out, and reset their passwords.
 
 __Ease of use:__
 
-Users should be able to upload and verify data in a straightforward and intuitive way. Additionally, users should be able to view analyses in a high-level overview and have access to more detailed views of each analysis.
+- Users should be able to upload and verify data in a straightforward and intuitive way. Additionally, users should be able to view analyses in a high-level overview and have access to more detailed views of each analysis.
 
 
 #### b. Reliability
 
 __Data:__
 
-User data should be persisted to the appropriate database table and stored as a redundant flat file on the filesystem.
+- User data should be persisted to the appropriate database table and stored as a redundant flat file on the filesystem.
 
 #### c. Performance
 
@@ -90,7 +90,9 @@ __Server performance:__
 - Could infrastructure must include a PostgreSQL database.
 
 #### h. Legal
-
+- The system should use open source libraries with permissive licensing.
+- Client data should remain confidential
+- Student should remain the intellectual property of the students
 ### iv. System Models
 
 #### a. Scenarios
