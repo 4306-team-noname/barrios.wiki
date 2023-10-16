@@ -101,6 +101,8 @@ __User Login__
 
 ![User login flow diagram](https://github.com/4306-team-noname/barrios/blob/5d09635a9bbd1e730a2a3b7c23f46352e67ce8b9/assets/Iteration3/Barrios-SigninFlow.png)
 
+![Data upload flow diagram](https://github.com/4306-team-noname/barrios/blob/65c3d667876cd078c86b05a137fe522b17b2f89c/assets/Iteration3/Barrios-FileUploadFlow.drawio.png)
+
 #### b. Use case model
 
 #### c. Object model
