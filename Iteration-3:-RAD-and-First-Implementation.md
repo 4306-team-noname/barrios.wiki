@@ -145,3 +145,21 @@ __Analysis Use Case__
 [![Upload Data](https://github.com/4306-team-noname/barrios/blob/8662b4d7346404e5b0a1e10318412d4e02c54036/assets/Upload.png)](https://github.com/4306-team-noname/barrios/blob/8662b4d7346404e5b0a1e10318412d4e02c54036/assets/Upload.png)
 
 ## Glossary
+__Prophet__: A timeseries forecasting algorithm developed by Facebook/Meta
+__Emmett__: A Python web framework that provides routing (controllers), templating (views), and models. The framework also includes an "object relational mapper" for working with relational databases.
+__Object Relational Mapper__: Library with methods or functions for interacting with a database without the need for writing queries directly.
+__Inventory Management System (IMS)__: The database/datastore used by Barrios for tracking logistics and consumables for the International Space Station.
+
+
+## First Iteration
+Much of this iteration has been centered around exploring the client data, prototyping analysis functions, and implementing basic functionality.
+
+1. Implemented the beginnings of a file upload mechanism, which currently takes multipart form data, saves a file to the filesystem, and reads the field names of the provided tabular data. In the future, these field names will be used to determine which `UserData` table to save the user data to.
+
+__Data Controller__ - [Upload Route](https://github.com/4306-team-noname/barrios/blob/main/src/controllers/data.py#L18)
+
+![Upload Route Code](https://github.com/4306-team-noname/barrios/blob/89c1f5fa75f76d8602362938c1a9caf62a20f49f/assets/Iteration3/Barrios-UploadRoute.png)
+
+__Prophet Algorithm__ - [Prototype Notebook]
+
+![Prophet Prototype](https://github.com/4306-team-noname/barrios/blob/89c1f5fa75f76d8602362938c1a9caf62a20f49f/assets/Iteration3/Barrios-ProphetPrototype.png)
