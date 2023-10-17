@@ -133,9 +133,7 @@ __Analysis Use Case__
 #### c. Object model
 ![Obhect Model](https://github.com/4306-team-noname/barrios/blob/7573f0e2c70d444978faf7ac0e20bd806972e3c5/assets/Iteration3/Barrios-ObjectModel.drawio.png)
 
-#### d. Dynamic model
-
-#### e. User interface - screen mock-ups
+#### d. User interface - screen mock-ups
 [![Dashboard](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Dashboard.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Dashboard.png)
 
 [![Usage](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Usage.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Usage.png)
