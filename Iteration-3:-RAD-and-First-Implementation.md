@@ -8,7 +8,7 @@
 
 [Josue Lozano](https://github.com/jlozano23)
 
-[Jeremy Miles](https://github.com/jeremymiles)
+[Jeremy Miles](https://github.com/jeremyjmiles)
 
 [Jeff Caldwell](https://github.com/nemo-omen)
 
