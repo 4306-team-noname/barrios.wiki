@@ -134,6 +134,15 @@ __Analysis Use Case__
 
 #### d. Dynamic model
 
-#### e. User interface - navigational paths and screen mock-ups
+#### e. User interface - screen mock-ups
+[![Dashboard](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Dashboard.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Dashboard.png)
+
+[![Usage](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Usage.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Usage.png)
+
+[![Predictions](https://github.com/4306-team-noname/barrios/blob/ddbb4c040b42c9b95bd618d392eb03bb7ca8814e/assets/Predictions2.png)](https://github.com/4306-team-noname/barrios/blob/ddbb4c040b42c9b95bd618d392eb03bb7ca8814e/assets/Predictions2.png)
+
+[![Flight Plan](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/FlightPlan.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/FlightPlan.png)
+
+[![Upload Data](https://github.com/4306-team-noname/barrios/blob/8662b4d7346404e5b0a1e10318412d4e02c54036/assets/Upload.png)](https://github.com/4306-team-noname/barrios/blob/8662b4d7346404e5b0a1e10318412d4e02c54036/assets/Upload.png)
 
 ## Glossary
