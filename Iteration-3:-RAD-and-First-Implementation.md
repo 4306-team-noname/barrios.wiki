@@ -131,6 +131,7 @@ __Analysis Use Case__
 ![Analysis Use case diagram](https://github.com/4306-team-noname/barrios/blob/35972f1f42fd99f741d803e7b5ccf660896e3e7d/assets/Iteration3/Barrios_RequestAnalysis_UseCase.drawio.png)
 
 #### c. Object model
+![Obhect Model](https://github.com/4306-team-noname/barrios/blob/7573f0e2c70d444978faf7ac0e20bd806972e3c5/assets/Iteration3/Barrios-ObjectModel.drawio.png)
 
 #### d. Dynamic model
 
