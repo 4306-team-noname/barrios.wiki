@@ -127,6 +127,9 @@ __Upload Data Use Case__
 
 ![Upload Data Use Case](https://github.com/4306-team-noname/barrios/blob/9acc9fe86047e2cec931e1551dfe3920f1b2eed3/assets/Iteration3/Barrios_UploadData_UseCase.drawio.png)
 
+__Analysis Use Case__
+![Analysis Use case diagram](https://github.com/4306-team-noname/barrios/blob/35972f1f42fd99f741d803e7b5ccf660896e3e7d/assets/Iteration3/Barrios_RequestAnalysis_UseCase.drawio.png)
+
 #### c. Object model
 
 #### d. Dynamic model
