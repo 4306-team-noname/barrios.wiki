@@ -123,6 +123,9 @@ __Request Analysis Scenario__
 ![Analysis request flow diagram](https://github.com/4306-team-noname/barrios/blob/9b7aabe013affb8c1214cbd4b8d610b680ab6c3f/assets/Iteration3/Barrios-AnalysisFlowDiagram.png)
 
 #### b. Use case model
+__Upload Data Use Case__
+
+![Upload Data Use Case](https://github.com/4306-team-noname/barrios/blob/9acc9fe86047e2cec931e1551dfe3920f1b2eed3/assets/Iteration3/Barrios_UploadData_UseCase.drawio.png)
 
 #### c. Object model
 
