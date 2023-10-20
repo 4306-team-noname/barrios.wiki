@@ -111,15 +111,20 @@ __Server performance:__
 
 #### a. Scenarios
 
-__User Login Scenario__
+##### File Upload Scenario
+__Initial Assumption__: A Barrios analyst is logged into the analysis application and has the required permissions to upload files. The files to be uploaded are in CSV format.
 
+__Normal__: The analyst presses the "Upload Data" button located in the left sidebar, then chooses a CSV file or a set of CSV files to upload to the application. Uploaded files are immediately validated against a set of "dictionaries" that match known Barrios datasets and inserted into the appropriate user data table. An error is returned to the user if the file does not match a known dictionary. An entry is then created in an upload table and each entry in the user data table is associated with that upload record.
 
-__File Upload Scenario__
-
+After the upload and persistence process is completed, a list of links to file previews is presented to the user. Each link leads to a page with an HTML table representation of the data they uploaded.
 
 
 __Request Analysis Scenario__
+__Initial Assumption__: A Barrios analyst is logged into the analysis application and has the required permissions to view and generate analyses.
 
+__Normal__: The analyst chooses the type of analysis they want, either a forecast or an optimization, and the date range they wish to use for analysis. Their date-range selection will be limited to a range of historical data in the application's database for that type of analysis.
+
+When they are done making their selections, the application will either return a stored analysis result based on their selection or generate the appropriate analysis and persist the results to the database.
 
 #### b. Use case model
 __Upload Data Use Case__
