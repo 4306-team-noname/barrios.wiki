@@ -167,16 +167,8 @@ __Data Upload__
 __Request Analysis__
 ![Request Analysis](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Sequence_AnalysisRequest.png)
 
-#### e. User interface - screen mock-ups
-[![Dashboard](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Dashboard.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Dashboard.png)
-
-[![Usage](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Usage.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Usage.png)
-
-[![Predictions](https://github.com/4306-team-noname/barrios/blob/ddbb4c040b42c9b95bd618d392eb03bb7ca8814e/assets/Predictions2.png)](https://github.com/4306-team-noname/barrios/blob/ddbb4c040b42c9b95bd618d392eb03bb7ca8814e/assets/Predictions2.png)
-
-[![Flight Plan](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/FlightPlan.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/FlightPlan.png)
-
-[![Upload Data](https://github.com/4306-team-noname/barrios/blob/8662b4d7346404e5b0a1e10318412d4e02c54036/assets/Upload.png)](https://github.com/4306-team-noname/barrios/blob/8662b4d7346404e5b0a1e10318412d4e02c54036/assets/Upload.png)
+#### e. User interface - navigational paths
+![Navigational Paths](https://github.com/4306-team-noname/barrios/blob/ad40960c3edb3296f3da1a44bec5789ce6b47050/assets/Iteration3/Take2/NavigationPaths.png)
 
 ## Glossary
 __Prophet__: A timeseries forecasting algorithm developed by Facebook/Meta
