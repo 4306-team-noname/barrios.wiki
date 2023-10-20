@@ -113,27 +113,61 @@ __Server performance:__
 
 __User Login Scenario__
 
-![User login flow diagram](https://github.com/4306-team-noname/barrios/blob/5d09635a9bbd1e730a2a3b7c23f46352e67ce8b9/assets/Iteration3/Barrios-SigninFlow.png)
 
 __File Upload Scenario__
 
-![Data upload flow diagram](https://github.com/4306-team-noname/barrios/blob/65c3d667876cd078c86b05a137fe522b17b2f89c/assets/Iteration3/Barrios-FileUploadFlow.drawio.png)
+
 
 __Request Analysis Scenario__
-![Analysis request flow diagram](https://github.com/4306-team-noname/barrios/blob/9b7aabe013affb8c1214cbd4b8d610b680ab6c3f/assets/Iteration3/Barrios-AnalysisFlowDiagram.png)
+
 
 #### b. Use case model
 __Upload Data Use Case__
 
-![Upload Data Use Case](https://github.com/4306-team-noname/barrios/blob/9acc9fe86047e2cec931e1551dfe3920f1b2eed3/assets/Iteration3/Barrios_UploadData_UseCase.drawio.png)
+![Upload Data Use Case](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/UseCase_UploadData.png)
 
 __Analysis Use Case__
-![Analysis Use case diagram](https://github.com/4306-team-noname/barrios/blob/35972f1f42fd99f741d803e7b5ccf660896e3e7d/assets/Iteration3/Barrios_RequestAnalysis_UseCase.drawio.png)
+![Analysis Use case diagram](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/UseCase_RequestAnalysis.png)
+
+__User Login Use Case__
+![User Login Use Case](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/UseCase_UserLogin.png)
+
+__User Administration Use Case__
+![User Admin Use Case](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/UseCase_UserAdmin.png)
 
 #### c. Object model
-![Obhect Model](https://github.com/4306-team-noname/barrios/blob/7573f0e2c70d444978faf7ac0e20bd806972e3c5/assets/Iteration3/Barrios-ObjectModel.drawio.png)
+![Object Model](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/ObjectModel.png)
 
-#### d. User interface - screen mock-ups
+![Class Model](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/ClassModel.png)
+
+#### d. Dynamic Models
+##### Activity Diagrams
+__User Sign-in__
+![User sign-in activity diagram](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Activity_Signin.png)
+
+__User Administration__
+![User Administration Activity Diagram](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Activity_UserAdmin.png)
+
+__File Upload__
+![File Upload Activity Diagram](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Activity_FileUpload.png)
+
+__Request Analysis__
+![Request Analysis Activity Diagram](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Activity_RequestAnalysis.png)
+
+##### Sequence Diagrams
+__User Registration__
+![User Registration](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Sequence_UserRegistration.png)
+
+__User Administration__
+![User Administration](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Sequence_UserPermissions.png)
+
+__Data Upload__
+![Data Upload](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Sequence_UploadData.png)
+
+__Request Analysis__
+![Request Analysis](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Sequence_AnalysisRequest.png)
+
+#### e. User interface - screen mock-ups
 [![Dashboard](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Dashboard.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Dashboard.png)
 
 [![Usage](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Usage.png)](https://github.com/4306-team-noname/barrios/blob/a68ef8f5ea0f99e87c499cc49ef82ff1cb4ed6cf/assets/Usage.png)
