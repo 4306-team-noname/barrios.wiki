@@ -41,7 +41,8 @@ The ISS analysis tool will give Barrios analysts the ability to quickly transfor
 The current system is a simplified approach based on the requirements defined in [iteration 2](https://github.com/4306-team-noname/barrios/wiki/Iteration-2:-Design). With this iteration, the code's focus is basic file upload and user data persistence. Additional work is underway to prototype predictive modeling, optimization, and accuracy analysis functionality that will be integrated into the application during a future iteration.
 
 ## Proposed System
-The proposed system will use an HTTP server framework named [Emmett](https://emmett.sh) to facilitate a basic Model-View-Controller application structure. With this structure, controllers will respond to HTTP requests and coordinate 
+The proposed system will use an HTTP server framework named [Emmett](https://emmett.sh) to facilitate a basic Model-View-Controller application structure. With this structure, controllers will respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling using the [Pandas](https://pandas.pydata.org) data library and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
+ 
 ### i. Overview
 
 ### ii. Functional Requirements
