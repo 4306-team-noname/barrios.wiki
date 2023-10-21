@@ -119,7 +119,7 @@ __Normal__: The analyst presses the "Upload Data" button located in the left sid
 After the upload and persistence process is completed, a list of links to file previews is presented to the user. Each link leads to a page with an HTML table representation of the data they uploaded.
 
 
-__Request Analysis Scenario__
+##### Request Analysis Scenario
 __Initial Assumption__: A Barrios analyst is logged into the analysis application and has the required permissions to view and generate analyses.
 
 __Normal__: The analyst chooses the type of analysis they want, either a forecast or an optimization, and the date range they wish to use for analysis. Their date-range selection will be limited to a range of historical data in the application's database for that type of analysis.
