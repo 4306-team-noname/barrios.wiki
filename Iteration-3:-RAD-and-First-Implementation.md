@@ -152,7 +152,7 @@ __User Sign-in__
 ![User sign-in activity diagram](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Activity_Signin.png)
 
 __User Administration__
-![User Administration Activity Diagram](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Activity_UserAdmin.png)
+![User Administration Activity Diagram](https://github.com/4306-team-noname/barrios/blob/b79eee2fbee1355c4216fe55f1dad1d8a690ee9d/assets/Iteration3/Take2/Activity_UserAdmin_v2.png)
 
 __File Upload__
 ![File Upload Activity Diagram](https://github.com/4306-team-noname/barrios/blob/b842ecdb3a353d3264bb1a9169d273cf661cf5bb/assets/Iteration3/Take2/Activity_FileUpload.png)
