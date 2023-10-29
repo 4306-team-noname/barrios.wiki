@@ -57,25 +57,25 @@ The proposed system has not changed since it was proposed in [Iteration 3](https
 
 __Auth & User__
 
-[Auth ERD](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_Auth_ERD.png)
+![Auth ERD](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_Auth_ERD.png)
 
 __Flight Plans__
 
-[Flight Plan ERD](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_Flightplan_ERD.png)
+![Flight Plan ERD](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_Flightplan_ERD.png)
 
 __Inventory Management System Overview__
 
-[IMS ERD Overview](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_IMS_Relations_ERD.png)
+![IMS ERD Overview](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_IMS_Relations_ERD.png)
 
 __Inventory Management Detail__
 
-[IMS Detail 1](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_IMS_Relations_ERD_Detail_1.png)
+![IMS Detail 1](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_IMS_Relations_ERD_Detail_1.png)
 
-[IMS Detail 2](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_IMS_Relations_ERD_Detail_2.png)
+![IMS Detail 2](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_IMS_Relations_ERD_Detail_2.png)
 
 __Other Tables__
 
-[Other Tables ERD](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_OtherTables_ERD.png)
+![Other Tables ERD](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration4/Barrios_OtherTables_ERD.png)
 
 ### v. Access control and security
 
