@@ -39,6 +39,15 @@ The ISS analysis tool is a web application that provides analysts at Barrios, an
 
 ### v. Access control and security
 
+__Access matrix__
+
+| Role    | Analyses   | Upload Data | Manage Users |
+| ------- | ---------- | ----------- | ------------ |
+| Viewer  | Read       |             |              |
+| Analyst | Read/Write | Read/Write  |              |
+| Admin   | Read/Write | Read/Write  | Read/Write   |
+
+
 ### vi. Global software control
 
 ### vii. Boundary conditions
