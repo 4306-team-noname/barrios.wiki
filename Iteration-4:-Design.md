@@ -18,6 +18,8 @@
 The ISS analysis tool is a web application that provides analysts at Barrios, an aerospace company, with logistics optimization, usage forecasting, and prediction accuracy analysis surrounding consumable delivery to the International Space Station (ISS).
 
 ### ii. Design goals
+1. Provide a clean, usable, intuitive interface for Barrios employees to upload user-generated data and view analysis results.
+2. Provide accurate and useful analyses, including supply-chain optimization, predictive modeling, and prediction accuracy analysis.
 
 ### iii. Definitions, acronyms, and abbreviations
 
