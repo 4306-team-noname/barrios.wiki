@@ -104,6 +104,15 @@ Synchronization between the browser and server will be handled like traditional 
 
 ### vii. Boundary conditions
 
+__Startup__
+The server software will run on what is essentially an infinite loop, waiting for HTTP requests. The true system, however, will start up when a client makes a request. If that request is targeted at a valid route, the request will be processed by a controller. If not, the system will return a 404 error.
+
+__Errors__
+All exceptions will be collected in an error log for additional analysis by developers. If the exception is severe enough that it fails to process a client request properly, it will be returned to the client as an error message with an HTTP status code.
+
+__Shut down__
+When a client ends a session, the system will ensure all active database connections used in client requests are closed and that any ongoing transactions are committed to the database.
+
 ## 4. Subsystem services
 
 __Controllers__
