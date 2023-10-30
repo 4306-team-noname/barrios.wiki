@@ -52,6 +52,8 @@ The proposed system has not changed since it was proposed in [Iteration 3](https
 
 ### ii. Subsystem decomposition
 
+![Subsystem Diagram](https://github.com/4306-team-noname/barrios/blob/d710303c81f762e6d4f9f2f0851caebb8685fa38/assets/Iteration4/Barrios_SubsystemDiagram.png)
+
 ### iii. Hardware/software mapping
 ![Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration2/Barrios-DeploymentDiagram.drawio.png)
 
