@@ -53,6 +53,7 @@ The proposed system has not changed since it was proposed in [Iteration 3](https
 ### ii. Subsystem decomposition
 
 ### iii. Hardware/software mapping
+![Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/3d8256f31db9b64a811e366a8d54d71d2c63066e/assets/Iteration2/Barrios-DeploymentDiagram.drawio.png)
 
 ### iv. Persistent data management
 
