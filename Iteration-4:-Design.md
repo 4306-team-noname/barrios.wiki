@@ -114,4 +114,8 @@ __Models__
 
 ![Models](https://github.com/4306-team-noname/barrios/blob/a5caac4e4bc6363b6255f21e7eb0cae710d2eaaa/assets/Iteration4/Copy%20of%20Barrios_SubsystemServices_Models.drawio.png)
 
+__Analyzers and Analysis__
+
+![Analyzers and Analysis](https://github.com/4306-team-noname/barrios/blob/04da5d50ce9358b48c87da264c8e8fd0e481262b/assets/Iteration4/Barrios-AnalysisClasses.png)
+
 ## Glossary
