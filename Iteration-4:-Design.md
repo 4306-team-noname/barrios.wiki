@@ -87,11 +87,11 @@ __Other Tables__
 
 __Access matrix__
 
-| Role    | Analyses   | Upload Data | Manage Users |
-| ------- | ---------- | ----------- | ------------ |
-| Viewer  | Read       |             |              |
-| Analyst | Read/Write | Read/Write  |              |
-| Admin   | Read/Write | Read/Write  | Read/Write   |
+| Role    | Analyses           | Upload Data         | Manage Users |
+| ------- | -------------------| ------------------- | ------------ |
+| Viewer  | Read               |                     |              |
+| Analyst | Read/Write/Execute | Read/Write/Execute  |              |
+| Admin   | Read/Write/Execute | Read/Write/Execute  | Read/Write   |
 
 
 ### vi. Global software control
