@@ -55,7 +55,7 @@ The proposed system has not changed since it was proposed in [Iteration 3](https
 
 ### iv. Persistent data management
 
-### Entity Relation Diagrams
+#### Entity Relation Diagrams
 
 __Auth & User__
 
