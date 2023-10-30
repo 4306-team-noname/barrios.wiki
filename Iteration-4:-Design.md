@@ -25,6 +25,7 @@ The ISS analysis tool is a web application that provides analysts at Barrios, an
 - __IMS__: Inventory Management System - Barrios' ISS inventory management datastore
 - __ORM__: Object Relational Mapper - A framework-specific set of classes and methods for interacting with a database
 - __ASGI__: Asynchronous Server Gateway Interface - An asynchronous calling convention for Python web servers
+- __DOM__: The _Document Object Model_ - A data structure that represents an `HTML` document.
 
 ### iv. References
 
