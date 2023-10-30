@@ -110,4 +110,8 @@ __Controllers__
 
 ![Controllers](https://github.com/4306-team-noname/barrios/blob/6f0950b4f122a4ff844f6ebdbd1b84eb72dd5b60/assets/Iteration4/Barrios_SubsystemServices_Controllers.png)
 
+__Models__
+
+![Models](https://github.com/4306-team-noname/barrios/blob/a5caac4e4bc6363b6255f21e7eb0cae710d2eaaa/assets/Iteration4/Copy%20of%20Barrios_SubsystemServices_Models.drawio.png)
+
 ## Glossary
