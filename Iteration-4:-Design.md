@@ -24,11 +24,13 @@ The ISS analysis tool is a web application that provides analysts at Barrios, an
 - __ISS__: International Space Station
 - __IMS__: Inventory Management System - Barrios' ISS inventory management datastore
 - __ORM__: Object Relational Mapper - A framework-specific set of classes and methods for interacting with a database
+- __ASGI__: Asynchronous Server Gateway Interface - An asynchronous calling convention for Python web servers
 
 ### iv. References
 
 - [Emmett](https://emmett.sh/docs/2.2.x): A "full-stack" web framework written in Python
 - [HTMX](https://htmx.org/docs/): A client-side JavaScript library that enhances HTML for easy communication with the server
+- [Hypermedia APIs vs. Data APIs](https://htmx.org/essays/hypermedia-apis-vs-data-apis/)
 - [PostgreSQL](https://www.postgresql.org/docs/): A relational SQL database
 - [Pandas](https://pandas.pydata.org/docs/user_guide/index.html): A Python library for exploring and manipulating tabular data
 - [DuckDB](https://duckdb.org/): An analytical database system that allows developers to run SQL queries directly on flat CSV files
@@ -89,6 +91,12 @@ __Access matrix__
 
 
 ### vi. Global software control
+
+Global software control for this system will be handled with a server-client architecture implemented using the [Emmett](https://emmett.sh) web framework. This will allow the server to respond to HTTP requests from a browser with HTML templates. These templates will be augmented using the [HTMX](https://htmx.org) library.
+
+Requests from the browser will be handled asynchronously by the server, allowing the system to respond to a larger number of requests than a synchronous server. This is made possible because the Emmett framework follows the `ASGI,` or [Asynchronous Server Gateway Interface](https://en.wikipedia.org/wiki/Asynchronous_Server_Gateway_Interface) convention. This convention allows web server software to respond to numerous concurrent requests without the need to enlist additional processes, which will save expensive computing resources.
+
+Synchronization between the browser and server will be handled like traditional HTTP servers. Rather than issuing responses using an intermediate language like `JSON`, server endpoints will respond with HTML. This will be possible by using [HTMX](https://htmx.org), a small JavaScript library that makes asynchronous calls to a web server and replaces appropriate sections of the `DOM` with the server's response. This removes the need for a client-side JavaScript framework and reduces the overall complexity of the application by ensuring all application state remains on the server.
 
 ### vii. Boundary conditions
 
