@@ -106,4 +106,8 @@ Synchronization between the browser and server will be handled like traditional 
 
 ## 4. Subsystem services
 
+__Controllers__
+
+![Controllers](https://github.com/4306-team-noname/barrios/blob/6f0950b4f122a4ff844f6ebdbd1b84eb72dd5b60/assets/Iteration4/Barrios_SubsystemServices_Controllers.png)
+
 ## Glossary
