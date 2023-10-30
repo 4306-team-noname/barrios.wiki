@@ -128,3 +128,13 @@ __Analyzers and Analysis__
 ![Analyzers and Analysis](https://github.com/4306-team-noname/barrios/blob/04da5d50ce9358b48c87da264c8e8fd0e481262b/assets/Iteration4/Barrios-AnalysisClasses.png)
 
 ## Glossary
+
+__ISS__: International Space Station
+__IMS__: Inventory Management System - Barrios' ISS inventory management datastore
+__ORM__: Object Relational Mapper - A framework-specific set of classes and methods for interacting with a database
+__ASGI__: Asynchronous Server Gateway Interface - An asynchronous calling convention for Python web servers
+__HTTP__: Hypertext Transfer Protocol - The messaging and networking protocol used to request and deliver hypermedia on the web
+__HTML__: Hypertext Markup Language - A language used to define hypertext documents for use by a web browser
+__DOM__: The Document Object Model - A data structure representing an HTML document and all of the elements contained therein.
+__PostgreSQL__: A popular relational database
+
