@@ -12,6 +12,7 @@
 
 [Jeff Caldwell](https://github.com/nemo-omen)
 
+
 ## 1. Introduction
 
 ### i. Purpose of the system
@@ -44,3 +45,12 @@ The ISS analysis tool is a web application that provides analysts at Barrios, an
 The ISS analysis tool will give Barrios analysts the ability to quickly transform user-provided data into three types of analysis: prior prediction accuracy assessment, logistics optimization, and predictive modeling.
 
 ## 2. Current software architecture
+
+The current architecture is based on a `Model-View-Controller` architecture. HTTP requests to the server will be handled by `Controllers`, which will coordinate with `Models` to generate or persist analyses based on how the user interacts with `Views`. In its current state, the system handles basic file uploads and the persistence of user-provided data to 
+
+## 3. Proposed software architecture
+The proposed system has not changed since it was proposed in [Iteration 3](https://github.com/4306-team-noname/barrios/wiki/Iteration-3:-RAD-and-First-Implementation), with the exception that the proposed system might use [DuckDB]() for performant, on-the-fly analysis of user-provided `CSV` files. The system will also use an HTTP server framework named [Emmett](https://emmett.sh) to facilitate a basic Model-View-Controller application structure. With this structure, controllers will respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling using either the [Pandas](https://pandas.pydata.org) data library or [DuckDB](https://duckdb.org/) and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
+
+### i. Overview
+
+### ii. Subsystem decomposition
