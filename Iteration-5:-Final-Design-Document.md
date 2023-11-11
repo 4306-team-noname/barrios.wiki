@@ -37,8 +37,8 @@ The ISS analysis tool is a web application that provides analysts at Barrios, an
 - [Hypermedia APIs vs. Data APIs](https://htmx.org/essays/hypermedia-apis-vs-data-apis/)
 - [PostgreSQL](https://www.postgresql.org/docs/): A relational SQL database
 - [Pandas](https://pandas.pydata.org/docs/user_guide/index.html): A Python library for exploring and manipulating tabular data
-- [DuckDB](https://duckdb.org/): An analytical database system that allows developers to run SQL queries directly on flat CSV files
 - [Prophet](https://facebook.github.io/prophet/docs/quick_start.html): A forecasting algorithm
+- [SciPy](https://scipy.org/): A collection of algorithms that include optimization functions
 
 ### v. Overview
 
