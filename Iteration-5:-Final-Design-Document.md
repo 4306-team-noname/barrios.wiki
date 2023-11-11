@@ -39,6 +39,7 @@ The ISS analysis tool is a web application that provides analysts at Barrios, an
 - [Pandas](https://pandas.pydata.org/docs/user_guide/index.html): A Python library for exploring and manipulating tabular data
 - [Prophet](https://facebook.github.io/prophet/docs/quick_start.html): A forecasting algorithm
 - [SciPy](https://scipy.org/): A collection of algorithms that include optimization functions
+- [Docker](https://docs.docker.com/): Virtualization software commonly used to deploy web applications
 
 ### v. Overview
 
@@ -79,6 +80,8 @@ This high-level overview of the ISS analysis system is based on the architecture
 
 ### iii. Hardware/Software Mapping
 
-![Barrios Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/139a1213dd94b4b662b7e491f1a699c9dcce2d40/assets/Iteration5/Barrios_DeploymentDiagram.png)
+The system will be packaged for deployment on either cloud or on-premises machines using [Docker](https://docs.docker.com/) containers. A PostgreSQL server will be required, which can be locally installed on the host machine or accessed through a connection to a remote PostgreSQL server. For the sake of simplicity, the PostgreSQL requirement is shown as a local installation below.
+
+![Barrios Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/922f389b1cce752f37c85370c8661beb55420249/assets/Iteration5/Barrios_DeploymentDiagram_2.png)
 
 ### iv. Persistent Data Management
