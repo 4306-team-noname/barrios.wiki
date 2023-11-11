@@ -72,4 +72,13 @@ As stated above, the architecture will be based on a variation of `MVC,` and the
 With this structure, views respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling through models that use either the [Pandas](https://pandas.pydata.org) data library, [SciPy](https://scipy.org/), and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
 
 ### ii. Subsystem decomposition
+
+This high-level overview of the ISS analysis system is based on the architecture of the Django HTTP framework. `Apps` within the larger server application contain `Views` and `Models.` `Views` coordinate between `Models,` `Templates,` and the user interface on the client's browser. `Models` represent different types of data needed for user management and analysis, and they coordinate the persistence and retrieval of data from the database. A detailed definition of these interactions will be shown in this document's __Subsystem Services__ section.
+
 ![Barrios Subsystem Decomposition](https://github.com/4306-team-noname/barrios/blob/af7064664abd9fc5d1ee445a012c006f5bc3e5b1/assets/Iteration5/Barrios_SubsystemDecomposition.png)
+
+### iii. Hardware/Software Mapping
+
+![Barrios Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/139a1213dd94b4b662b7e491f1a699c9dcce2d40/assets/Iteration5/Barrios_DeploymentDiagram.png)
+
+### iv. Persistent Data Management
