@@ -32,7 +32,7 @@ The ISS analysis tool is a web application that provides analysts at Barrios, an
 
 ### iv. References
 
-- [Emmett](https://emmett.sh/docs/2.2.x): A "full-stack" web framework written in Python
+- [Django](https://www.djangoproject.com/): A "full-stack" web framework written in Python
 - [HTMX](https://htmx.org/docs/): A client-side JavaScript library that enhances HTML for easy communication with the server
 - [Hypermedia APIs vs. Data APIs](https://htmx.org/essays/hypermedia-apis-vs-data-apis/)
 - [PostgreSQL](https://www.postgresql.org/docs/): A relational SQL database
@@ -46,10 +46,27 @@ The ISS analysis tool will give Barrios analysts the ability to quickly transfor
 
 ## 2. Current software architecture
 
-The current architecture is based on a `Model-View-Controller` architecture. HTTP requests to the server will be handled by `Controllers`, which will coordinate with `Models` to generate or persist analyses based on how the user interacts with `Views`. In its current state, the system handles basic file uploads and the persistence of user-provided data to 
+The current architecture is, for the most part, dictated by the architecture of the Django web framework. This framework follows a "Model-View-Controller" pattern, though internally, it uses different names for each component of that pattern. Django provides the `View` class to serve as a traditional controller, and a `Template` to serve as a view. `Models` remain the same in Django as they do in traditional MVC.
 
 ## 3. Proposed software architecture
-The proposed system has not changed since it was proposed in [Iteration 3](https://github.com/4306-team-noname/barrios/wiki/Iteration-3:-RAD-and-First-Implementation), with the exception that the proposed system might use [DuckDB]() for performant, on-the-fly analysis of user-provided `CSV` files. The system will also use an HTTP server framework named [Emmett](https://emmett.sh) to facilitate a basic Model-View-Controller application structure. With this structure, controllers will respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling using either the [Pandas](https://pandas.pydata.org) data library or [DuckDB](https://duckdb.org/) and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
+As stated above, the architecture will be based on a variation of `MVC`, and the organization of each component of the architecture will be centered around individual use cases that follow the application's user interface. Each discrete page presented through the interface of the application is represented within the system's directory structure as what Django refers to as an `App`. In practical terminology, an `App` is simply a subdirectory within the project that contains the views, models, and associated complimentary classes or pieces of functionality to help everything work together.
+
+```bash
+# An example use case or "App" directory
+
+├── data
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
+│   ├── migrations
+│   ├── models
+│   ├── tests
+│   ├── urls.py
+│   ├── utils
+│   └── views.py
+```
+
+With this structure, views will respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling using either the [Pandas](https://pandas.pydata.org) data library or [DuckDB](https://duckdb.org/) and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
 
 ### i. Overview
 
