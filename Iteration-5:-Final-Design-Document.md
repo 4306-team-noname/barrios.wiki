@@ -46,10 +46,13 @@ The ISS analysis tool will give Barrios analysts the ability to quickly transfor
 
 ## 2. Current software architecture
 
-The current architecture is, for the most part, dictated by the architecture of the Django web framework. This framework follows a "Model-View-Controller" pattern, though internally, it uses different names for each component of that pattern. Django provides the `View` class to serve as a traditional controller, and a `Template` to serve as a view. `Models` remain the same in Django as they do in traditional MVC.
+The current architecture is, for the most part, dictated by the architecture of the Django web framework. This framework follows a "Model-View-Controller" pattern, though it uses different names for each component of that pattern internally. Django provides the `View` class as a traditional controller and a `Template` as a view. `Models` remain the same in Django as in traditional MVC.
 
 ## 3. Proposed software architecture
-As stated above, the architecture will be based on a variation of `MVC`, and the organization of each component of the architecture will be centered around individual use cases that follow the application's user interface. Each discrete page presented through the interface of the application is represented within the system's directory structure as what Django refers to as an `App`. In practical terminology, an `App` is simply a subdirectory within the project that contains the views, models, and associated complimentary classes or pieces of functionality to help everything work together.
+
+### i. Overview
+
+As stated above, the architecture will be based on a variation of `MVC,` and the organization of each architecture component will be centered around individual use cases that follow the application's user interface. Each discrete page presented through the application interface is represented within the system's directory structure as what Django refers to as an `App.` In practical terminology, an `App` is simply a subdirectory within the project containing the views, models, and associated complimentary classes or functionality to help everything work together.
 
 ```bash
 # An example use case or "App" directory
@@ -66,8 +69,6 @@ As stated above, the architecture will be based on a variation of `MVC`, and the
 │   └── views.py
 ```
 
-With this structure, views will respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling using either the [Pandas](https://pandas.pydata.org) data library or [DuckDB](https://duckdb.org/) and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
-
-### i. Overview
+With this structure, views respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling through models that use either the [Pandas](https://pandas.pydata.org) data library, [SciPy](https://scipy.org/), and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
 
 ### ii. Subsystem decomposition
