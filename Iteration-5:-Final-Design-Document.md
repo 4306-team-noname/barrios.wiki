@@ -72,3 +72,4 @@ As stated above, the architecture will be based on a variation of `MVC,` and the
 With this structure, views respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling through models that use either the [Pandas](https://pandas.pydata.org) data library, [SciPy](https://scipy.org/), and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
 
 ### ii. Subsystem decomposition
+![Barrios Subsystem Decomposition](https://github.com/4306-team-noname/barrios/blob/af7064664abd9fc5d1ee445a012c006f5bc3e5b1/assets/Iteration5/Barrios_SubsystemDecomposition.png)
