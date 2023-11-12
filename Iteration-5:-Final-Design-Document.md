@@ -85,3 +85,14 @@ The system will be packaged for deployment on either cloud or on-premises machin
 ![Barrios Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/922f389b1cce752f37c85370c8661beb55420249/assets/Iteration5/Barrios_DeploymentDiagram_2.png)
 
 ### iv. Persistent Data Management
+#### Entities Related by Item Category
+
+![Entities Related by Item Category](https://github.com/4306-team-noname/barrios/blob/9170f084050453480b1856e0a3c04331569b8097/assets/Iteration5/Barrios_ERD_Category.png)
+
+#### Time Series Entities
+
+![Time Series Entities](https://github.com/4306-team-noname/barrios/blob/9170f084050453480b1856e0a3c04331569b8097/assets/Iteration5/Barrios_ERD_TimeSeries.png)
+
+#### User and Django-Specific Entities
+
+![User and Django Specific Entities](https://github.com/4306-team-noname/barrios/blob/9170f084050453480b1856e0a3c04331569b8097/assets/Iteration5/Barrios_ERD_UserDjango.png)
