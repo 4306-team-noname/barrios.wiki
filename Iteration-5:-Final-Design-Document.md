@@ -96,3 +96,14 @@ The system will be packaged for deployment on either cloud or on-premises machin
 #### User and Django-Specific Entities
 
 ![User and Django Specific Entities](https://github.com/4306-team-noname/barrios/blob/9170f084050453480b1856e0a3c04331569b8097/assets/Iteration5/Barrios_ERD_UserDjango.png)
+
+### v. Access control and security
+
+__Access matrix__
+
+| Role    | Analyses            | View Files | Upload Data         | Manage Users |
+| ------- | ------------------- | ---------- | ------------------- | ------------ |
+| Viewer  | Read                |            |                     |              |
+| Analyst | Read/Write/Execute  | Read       | Read/Write/Execute  |              |
+| Admin   | Read/Write/Execute  | Read       | Read/Write/Execute  | Read/Write   |
+
