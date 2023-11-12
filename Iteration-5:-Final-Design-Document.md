@@ -85,15 +85,21 @@ The system will be packaged for deployment on either cloud or on-premises machin
 ![Barrios Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/997c9af848eee2d31ebfe90ce5a39c8bdb868edc/assets/Iteration5/Barrios_DeploymentDiagram.png)
 
 ### iv. Persistent Data Management
-#### Entities Related by Item Category
+#### User Data and File Storage Entities
+
+The following set of entities, with the exception of `uploads,` represents the datatypes contained in the client's data that is not specifically time-series data. The majority of the entities in this set are related by a category ID or a category name. Not all references to a category ID or a category name share the same nomenclature, requiring the inclusion of the relation table "categories."
 
 ![Entities Related by Item Category](https://github.com/4306-team-noname/barrios/blob/9170f084050453480b1856e0a3c04331569b8097/assets/Iteration5/Barrios_ERD_Category.png)
 
 #### Time Series Entities
 
+The following entities represent user data that follows a time-series structure. Most of the entities are not related, with the exception of the two crew flight plan tables — `iss_flight_plan_crews` and `iss_flight_plan_crew_nationality_lookup.`
+
 ![Time Series Entities](https://github.com/4306-team-noname/barrios/blob/9170f084050453480b1856e0a3c04331569b8097/assets/Iteration5/Barrios_ERD_TimeSeries.png)
 
 #### User and Django-Specific Entities
+
+These entities are provided out-of-the-box by the Django framework for user management and authentication. The only modification made by Team Noname was the creation of a `CustomUser,` which is suggested by the Django documentation as a means to facilitate the addition of custom fields onto the default `User` model.
 
 ![User and Django Specific Entities](https://github.com/4306-team-noname/barrios/blob/9170f084050453480b1856e0a3c04331569b8097/assets/Iteration5/Barrios_ERD_UserDjango.png)
 
