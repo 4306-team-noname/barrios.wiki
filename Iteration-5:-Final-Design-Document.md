@@ -99,7 +99,7 @@ The following entities represent user data that follows a time-series structure.
 
 #### User and Django-Specific Entities
 
-These entities are provided out-of-the-box by the Django framework for user management and authentication. The only modification made by Team Noname was the creation of a `CustomUser,` which is suggested by the Django documentation as a means to facilitate the addition of custom fields onto the default `User` model.
+The Django framework provides these entities for user management, authentication, and database migrations. The only modification made by Team Noname was the creation of a `CustomUser,` which is suggested by the Django documentation as a means to facilitate the addition of custom fields onto the default `User` model.
 
 ![User and Django Specific Entities](https://github.com/4306-team-noname/barrios/blob/9170f084050453480b1856e0a3c04331569b8097/assets/Iteration5/Barrios_ERD_UserDjango.png)
 
