@@ -76,7 +76,7 @@ With this structure, views respond to HTTP requests sent from a browser-based HT
 
 This high-level overview of the ISS analysis system is based on the architecture of the Django HTTP framework. `Apps` within the larger server application contain `Views` and `Models.` `Views` coordinate between `Models,` `Templates,` and the user interface on the client's browser. `Models` represent different types of data needed for user management and analysis, and they coordinate the persistence and retrieval of data from the database. A detailed definition of these interactions will be shown in this document's __Subsystem Services__ section.
 
-![Barrios Subsystem Decomposition](https://github.com/4306-team-noname/barrios/blob/af7064664abd9fc5d1ee445a012c006f5bc3e5b1/assets/Iteration5/Barrios_SubsystemDecomposition.png)
+![Barrios Subsystem Decomposition](https://github.com/4306-team-noname/barrios/blob/098b9fe02bdae4efc611f807e4a69e4ec2767ce0/assets/Iteration5/Barrios_SubsystemDecomposition_Full.png)
 
 ### iii. Hardware/Software Mapping
 
