@@ -107,3 +107,43 @@ __Access matrix__
 | Analyst | Read/Write/Execute  | Read       | Read/Write/Execute  |              |
 | Admin   | Read/Write/Execute  | Read       | Read/Write/Execute  | Read/Write   |
 
+### vi. Global software control
+
+Global software control for this system will be handled with a server-client architecture implemented using the [Emmett](https://emmett.sh) web framework. This will allow the server to respond to HTTP requests from a browser with HTML templates. These templates will be augmented using the [HTMX](https://htmx.org) library.
+
+Requests from the browser will be handled asynchronously by the server, allowing the system to respond to a larger number of requests than a synchronous server. This is made possible because the Emmett framework follows the `ASGI,` or [Asynchronous Server Gateway Interface](https://en.wikipedia.org/wiki/Asynchronous_Server_Gateway_Interface) convention. This convention allows web server software to respond to numerous concurrent requests without the need to enlist additional processes, which will save expensive computing resources.
+
+Synchronization between the browser and server will be handled like traditional HTTP servers. Rather than issuing responses using an intermediate language like `JSON`, server endpoints will respond with HTML. This will be possible by using [HTMX](https://htmx.org), a small JavaScript library that makes asynchronous calls to a web server and replaces appropriate sections of the `DOM` with the server's response. This removes the need for a client-side JavaScript framework and reduces the overall complexity of the application by ensuring all application state remains on the server.
+
+### vii. Boundary conditions
+
+__Startup__
+The server software will run on what is essentially an infinite loop, waiting for HTTP requests. The true system, however, will start up when a client makes a request. If that request is targeted at a valid route, the request will be processed by a controller. If not, the system will return a 404 error.
+
+__Errors__
+All exceptions will be collected in an error log for additional analysis by developers. If the exception is severe enough that it fails to process a client request properly, it will be returned to the client as an error message with an HTTP status code.
+
+__Shut down__
+When a client ends a session, the system will ensure all active database connections used in client requests are closed and that any ongoing transactions are committed to the database.
+
+## 4. Subsystem services
+
+## Glossary
+
+__ISS__: International Space Station
+
+__IMS__: Inventory Management System - Barrios' ISS inventory management datastore
+
+__ORM__: Object Relational Mapper - A framework-specific set of classes and methods for interacting with a database
+
+__ASGI__: Asynchronous Server Gateway Interface - An asynchronous calling convention for Python web servers
+
+__HTTP__: Hypertext Transfer Protocol - The messaging and networking protocol used to request and deliver hypermedia on the web
+
+__HTML__: Hypertext Markup Language - A language used to define hypertext documents for use by a web browser
+
+__DOM__: The Document Object Model - A data structure representing an HTML document and all of the elements contained therein.
+
+__PostgreSQL__: A popular relational database
+
+## Appendix
