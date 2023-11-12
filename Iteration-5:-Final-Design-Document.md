@@ -82,7 +82,7 @@ This high-level overview of the ISS analysis system is based on the architecture
 
 The system will be packaged for deployment on either cloud or on-premises machines using [Docker](https://docs.docker.com/) containers. A PostgreSQL server will be required, which can be locally installed on the host machine or accessed through a connection to a remote PostgreSQL server. For the sake of simplicity, the PostgreSQL requirement is shown as a local installation below.
 
-![Barrios Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/922f389b1cce752f37c85370c8661beb55420249/assets/Iteration5/Barrios_DeploymentDiagram_2.png)
+![Barrios Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/997c9af848eee2d31ebfe90ce5a39c8bdb868edc/assets/Iteration5/Barrios_DeploymentDiagram.png)
 
 ### iv. Persistent Data Management
 #### Entities Related by Item Category
