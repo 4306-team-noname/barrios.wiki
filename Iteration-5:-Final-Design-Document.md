@@ -181,3 +181,7 @@ __DOM__: The Document Object Model - A data structure representing an HTML docum
 __PostgreSQL__: A popular relational database
 
 ## Appendix
+
+### Project Roadmap
+
+![Roadmap](https://github.com/4306-team-noname/barrios/blob/a4fa36f9bc7ec8d85d6d7e8cde3ffac7f64c9acd/assets/Iteration5/Roadmap.png)
