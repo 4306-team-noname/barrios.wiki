@@ -158,11 +158,11 @@ When a client ends a session, the system will ensure all active database connect
 
 ### Optimization Subsystem
 
-![Optimization Subsystem]()
+![Optimization Subsystem](https://github.com/4306-team-noname/barrios/blob/c44ed64c1b2cbb8fd85247ab58d300afd816118c/assets/Iteration5/Optimization_Subsystem.png)
 
 ## Forecast Subsystem
 
-![Forecast Subsystem]()
+![Forecast Subsystem](https://github.com/4306-team-noname/barrios/blob/c44ed64c1b2cbb8fd85247ab58d300afd816118c/assets/Iteration5/Forecast_Subsystem.png)
 
 ## Glossary
 
