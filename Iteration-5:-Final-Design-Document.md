@@ -146,7 +146,7 @@ When a client ends a session, the system will ensure all active database connect
 
 ![Dashboard Subsystem](https://github.com/4306-team-noname/barrios/blob/b62a5997b47c7ec101d08578e6ade96767a01941/assets/Iteration5/Dashboard_Subsystem.png)
 
-## Data Subsystem
+### Data Subsystem
 
 ![Data Subsystem](https://github.com/4306-team-noname/barrios/blob/d562bd3a31fd818970d096d07d710571bbaa69ee/assets/Iteration5/Data_Subsystem.png)
 
@@ -161,6 +161,19 @@ When a client ends a session, the system will ensure all active database connect
 ## Forecast Subsystem
 
 ![Forecast Subsystem](https://github.com/4306-team-noname/barrios/blob/c44ed64c1b2cbb8fd85247ab58d300afd816118c/assets/Iteration5/Forecast_Subsystem.png)
+
+## 5. Implementation
+.
+├── accounts - Jeremy/Jeff
+├── barrios - Project.Framework specific
+├── dashboard - Jeremy/Jeff
+├── data - Jeremy/Jeff
+├── forecast - Jonathan/Jeff/Jeremy
+├── home - Jeremy/Jeff
+├── static - Static files
+├── supply - Carlos/Jeff/Jeremy
+├── templates - HTML Pages - Jeremy/Jeff
+└── usage - Josue/Jeff/Jeremy
 
 ## Glossary
 
