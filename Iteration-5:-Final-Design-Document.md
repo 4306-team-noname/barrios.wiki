@@ -140,6 +140,14 @@ When a client ends a session, the system will ensure all active database connect
 
 ## 4. Subsystem services
 
+### Accounts Subsystem
+
+![Accounts Subsystem](https://github.com/4306-team-noname/barrios/blob/c71a1e1a52e836631fbd5a58d016db19f6246964/assets/Iteration5/Accounts_Subsystem.png)
+
+### Dashboard Subsystem
+
+![Dashboard Subsystem](https://github.com/4306-team-noname/barrios/blob/c71a1e1a52e836631fbd5a58d016db19f6246964/assets/Iteration5/Dashboard_Subsystem.png)
+
 ## Glossary
 
 __ISS__: International Space Station
