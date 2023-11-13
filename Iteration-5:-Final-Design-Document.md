@@ -163,6 +163,8 @@ When a client ends a session, the system will ensure all active database connect
 ![Forecast Subsystem](https://github.com/4306-team-noname/barrios/blob/c44ed64c1b2cbb8fd85247ab58d300afd816118c/assets/Iteration5/Forecast_Subsystem.png)
 
 ## 5. Implementation
+
+```bash
 .
 ├── accounts - Jeremy/Jeff
 ├── barrios - Project.Framework specific
@@ -174,6 +176,7 @@ When a client ends a session, the system will ensure all active database connect
 ├── supply - Carlos/Jeff/Jeremy
 ├── templates - HTML Pages - Jeremy/Jeff
 └── usage - Josue/Jeff/Jeremy
+```
 
 ## Glossary
 
