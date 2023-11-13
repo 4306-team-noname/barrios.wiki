@@ -121,11 +121,9 @@ __Access matrix__
 
 ### vi. Global software control
 
-Global software control for this system will be handled with a server-client architecture implemented using the [Emmett](https://emmett.sh) web framework. This will allow the server to respond to HTTP requests from a browser with HTML templates. These templates will be augmented using the [HTMX](https://htmx.org) library.
+Global software control for this system will be handled with a server-client architecture implemented using the [Django](https://www.djangoproject.com/) web framework. This will allow the server to respond to HTTP requests from a browser with HTML templates. These templates will be augmented using the [HTMX](https://htmx.org) library.
 
-Requests from the browser will be handled asynchronously by the server, allowing the system to respond to a larger number of requests than a synchronous server. This is made possible because the Emmett framework follows the `ASGI,` or [Asynchronous Server Gateway Interface](https://en.wikipedia.org/wiki/Asynchronous_Server_Gateway_Interface) convention. This convention allows web server software to respond to numerous concurrent requests without the need to enlist additional processes, which will save expensive computing resources.
-
-Synchronization between the browser and server will be handled like traditional HTTP servers. Rather than issuing responses using an intermediate language like `JSON`, server endpoints will respond with HTML. This will be possible by using [HTMX](https://htmx.org), a small JavaScript library that makes asynchronous calls to a web server and replaces appropriate sections of the `DOM` with the server's response. This removes the need for a client-side JavaScript framework and reduces the overall complexity of the application by ensuring all application state remains on the server.
+Synchronization between the browser and server will be handled via HTTP. Rather than issuing responses using an intermediate language like `JSON`, server endpoints will respond with HTML. This will be possible by using [HTMX](https://htmx.org), a small JavaScript library that makes asynchronous calls to a web server and replaces appropriate sections of the `DOM` with the server's response. This removes the need for a client-side JavaScript framework and reduces the overall complexity of the application by ensuring all application state remains on the server.
 
 ### vii. Boundary conditions
 
