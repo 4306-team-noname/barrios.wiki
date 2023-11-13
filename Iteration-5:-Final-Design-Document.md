@@ -164,6 +164,8 @@ When a client ends a session, the system will ensure all active database connect
 
 ## 5. Implementation
 
+__A high-level overview of each subsystem ("App") and the developers responsible for each.__
+
 ```bash
 .
 ├── accounts - Jeremy/Jeff
@@ -177,6 +179,89 @@ When a client ends a session, the system will ensure all active database connect
 ├── templates - HTML Pages - Jeremy/Jeff
 └── usage - Josue/Jeff/Jeremy
 ```
+__A detailed view of the project and the files within__
+
+```bash
+.
+├── accounts
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
+│   ├── migrations
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+├── barrios
+│   ├── asgi.py
+│   ├── middleware.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── dashboard
+│   ├── admin.py
+│   ├── apps.py
+│   ├── tests.py
+│   ├── urls.py
+│   ├── views
+│   └── views.py
+├── data
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
+│   ├── migrations
+│   ├── models
+│   ├── tests
+│   ├── urls.py
+│   ├── utils
+│   └── views.py
+├── forecast
+│   ├── admin.py
+│   ├── apps.py
+│   ├── migrations
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+├── home
+│   ├── admin.py
+│   ├── apps.py
+│   ├── migrations
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+├── manage.py
+├── static
+│   ├── favicon.svg
+│   ├── scripts
+│   └── style
+├── supply
+│   ├── admin.py
+│   ├── apps.py
+│   ├── migrations
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+├── templates
+│   ├── assets
+│   ├── base.html
+│   ├── components
+│   ├── dashboard_layout.html
+│   ├── index.html
+│   └── pages
+└── usage
+    ├── admin.py
+    ├── apps.py
+    ├── migrations
+    ├── models.py
+    ├── tests.py
+    ├── urls.py
+    └── views.py
+
+```
+
 
 ## Glossary
 
