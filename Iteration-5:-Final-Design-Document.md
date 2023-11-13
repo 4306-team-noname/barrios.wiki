@@ -154,11 +154,11 @@ When a client ends a session, the system will ensure all active database connect
 
 ### Usage Subsystem
 
-![Usage Subsystem]
+![Usage Subsystem](https://github.com/4306-team-noname/barrios/blob/cfd6e240816a70076992402aaf8813b0375801dd/assets/Iteration5/Usage_Subsystem.png)
 
 ### Optimization Subsystem
 
-![Usage Subsystem]()
+![Optimization Subsystem]()
 
 ## Forecast Subsystem
 
