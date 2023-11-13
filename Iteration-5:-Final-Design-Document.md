@@ -150,7 +150,19 @@ When a client ends a session, the system will ensure all active database connect
 
 ## Data Subsystem
 
-![Data Subsystem]()
+![Data Subsystem](https://github.com/4306-team-noname/barrios/blob/d562bd3a31fd818970d096d07d710571bbaa69ee/assets/Iteration5/Data_Subsystem.png)
+
+### Usage Subsystem
+
+![Usage Subsystem]
+
+### Optimization Subsystem
+
+![Usage Subsystem]()
+
+## Forecast Subsystem
+
+![Forecast Subsystem]()
 
 ## Glossary
 
