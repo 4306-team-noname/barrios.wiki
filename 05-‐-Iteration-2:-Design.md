@@ -88,6 +88,56 @@ Models will either represent optimized, forecast, or analysis data or act as the
 [![Deployment Diagram](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-DeploymentDiagram.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-DeploymentDiagram.drawio.png)
 
 ## Class Diagrams
+
+### User Classes
+
+```mermaid
+
+classDiagram
+  class AccountsConfig {
+    default_auto_field : str
+    name : str
+  }
+  class CustomUser {
+  }
+  class CustomUserAdmin {
+    add_form
+    form
+    list_display : list
+    model
+  }
+  class CustomUserChangeForm {
+  }
+  class CustomUserCreationForm {
+  }
+  class LoginForm {
+    password : CharField
+    username : CharField
+  }
+  class Meta {
+    fields : tuple
+    model
+  }
+  class Meta {
+    fields : tuple
+    model
+  }
+  class Migration {
+    dependencies : list
+    initial : bool
+    operations : list
+  }
+  class Profile {
+    user : OneToOneField
+  }
+  CustomUserChangeForm --* CustomUserAdmin : form
+  CustomUserCreationForm --* CustomUserAdmin : add_form
+  CustomUser --* CustomUserAdmin : model
+  CustomUser --* Meta : model
+  CustomUser --* Meta : model
+
+```
+
 ### Domain Classes
 Domain classes are the base components of the system. Most of them, for example, `User` and `File`, represent application data and have no methods. Some, such as the `Analyzer` classes, only exist to run analyses of a specific type and generate various `Analysis` classes. The `Result` class represents an operation's outcome and will assist in consistent error handling across the application.
 
