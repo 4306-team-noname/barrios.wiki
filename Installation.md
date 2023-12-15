@@ -1,8 +1,14 @@
+> [!IMPORTANT]
+> These installation instructions cover installing and running the __development version__ of the ISS Analysis Tool. This software is a demonstration and should not yet be considered "production-ready" and further development is required to make it suitable to use in a production environment. For further development, please contact the members of [Team Noname](https://github.com/4306-team-noname/barrios/wiki/Barrios-ISS-Analysis-Tool) 
+
 ## Prerequisites
 A running PostgreSQL server is required for the Barrios IS Analysis Tool. Installation instructions for PostgreSQL can be found [on their website](https://www.postgresql.org/). The development version of the analysis tool at the [project repository](https://github.com/4306-team-noname/barrios) includes Docker images with Postgres and PGAdmin.
 
 > [!IMPORTANT]
 > If running the development version, you must have Docker and Docker Compose installed on the host computer for everything to work correctly. Both can be obtained by installing [Docker Desktop](https://www.docker.com/products/docker-desktop/). If you don't want to install Docker Desktop, follow the installation instructions for installing the [Docker Engine](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) separately.
+
+## Installing the ISS Analysis Tool
+First, clone or download the [project repository](https://github.com/4306-team-noname/barrios)
 
 ## Create a virtual environment and install dependencies
 
