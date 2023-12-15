@@ -2,7 +2,7 @@
 A running PostgreSQL server is required for the Barrios IS Analysis Tool. The development version of the analysis tool at the [project repository](https://github.com/4306-team-noname/barrios) includes a Docker image with Postgres and PGAdmin.
 
 > [!IMPORTANT]
-> If running the development version, you must have `docker` and `docker-compose` installed on the host computer for everything to work correctly. Both can be obtained by installing [Docker Desktop](https://www.docker.com/products/docker-desktop/). If you don't want to install Docker Desktop, follow the installation instructions for installing the [Docker Engine](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) separately.
+> If running the development version, you must have Docker and Docker Compose installed on the host computer for everything to work correctly. Both can be obtained by installing [Docker Desktop](https://www.docker.com/products/docker-desktop/). If you don't want to install Docker Desktop, follow the installation instructions for installing the [Docker Engine](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) separately.
 
 ## Create a virtual environment and install dependencies
 
