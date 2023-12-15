@@ -90,10 +90,10 @@ Water is the most likely consumable to incur a violation of minimum resupply thr
 ![Water Failure](https://github.com/4306-team-noname/barrios/blob/ff0721e778ddb1218bb342f1a5b04885b2aba6b7/assets/Final/MostLikelyFailureConsumable.png)
 
 ## Installation
-Installation instructions are on the [Installation Instructions](#) page.
+Installation instructions are on the [Installation Instructions](https://github.com/4306-team-noname/barrios/wiki/01-%E2%80%90-Installation) page.
 
 ## User Manual
-A user manual can be found on the [User Manual](#) page.
+A user manual can be found on the [User Manual](https://github.com/4306-team-noname/barrios/wiki/02-%E2%80%90-User-Manual) page.
 
 ## Project Iterations
 - [Iteration 1: Requirements](https://github.com/4306-team-noname/barrios/wiki/Iteration-1:-Requirements)
@@ -103,4 +103,4 @@ A user manual can be found on the [User Manual](#) page.
 - [Iteration 5: Final Design Document](https://github.com/4306-team-noname/barrios/wiki/Iteration-5:-Final-Design-Document)
 
 ## Project Presentation
-A slideshow presentation describing the project and its implementation can be found on the [Presentation](#) page.
+A slideshow presentation describing the project and its implementation can be found on the [Presentation](https://github.com/4306-team-noname/barrios/wiki/09-%E2%80%90-Presentation) page.
