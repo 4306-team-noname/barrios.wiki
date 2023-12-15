@@ -2,7 +2,7 @@
 
 ## Team Noname
 
-[Jonathan Morgan](https://github.com/jmorgan28-01)
+[Jeff Caldwell](https://github.com/nemo-omen)
 
 [Carlos Cardenas](https://github.com/arcxcc)
 
@@ -10,7 +10,7 @@
 
 [Jeremy Miles](https://github.com/jeremyjmiles)
 
-[Jeff Caldwell](https://github.com/nemo-omen)
+[Jonathan Morgan](https://github.com/jmorgan28-01)
 
 
 ## 1. Introduction
