@@ -22,7 +22,7 @@ cd <installation_dir>/barrios
 ```
 
 > [!NOTE]
-> The top-level `barrios` project directory contains three subdirectories. Only one of these directories is necessary to run the project — the `server/' directory. The `archive/` directory is included in the repository as evidence of the team's exploratory work and the `assets/' directory is included to serve images and diagrams to the project wiki. You can safely investigate or delete either directory without affecting the application or its ability to run.
+> The top-level `barrios` project directory contains three subdirectories. Only one of these directories is necessary to run the project — the `server/` directory. The `archive/` directory is included in the repository as evidence of the team's exploratory work and the `assets/' directory is included to serve images and diagrams to the project wiki. You can safely investigate or delete either directory without affecting the application or its ability to run.
 
 ```bash
 barrios/
