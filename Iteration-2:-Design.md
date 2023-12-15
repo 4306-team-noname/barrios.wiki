@@ -141,6 +141,35 @@ classDiagram
 
 ```
 
+```mermaid
+classDiagram
+  class accounts {
+  }
+  class admin {
+  }
+  class apps {
+  }
+  class forms {
+  }
+  class migrations {
+  }
+  class 0001_initial {
+  }
+  class models {
+  }
+  class tests {
+  }
+  class urls {
+  }
+  class views {
+  }
+  admin --> forms
+  admin --> models
+  forms --> models
+  views --> forms
+
+```
+
 ### Service Classes
 Service classes, such as controllers, services, and repositories, will be implemented using basic dependency injection. As such, their relationships are modeled as dependencies.
 #### User Service
