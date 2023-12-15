@@ -2,7 +2,7 @@
 
 ## Team Noname
 
-[Jonathan Morgan](https://github.com/jmorgan28-01)
+[Jeff Caldwell](https://github.com/nemo-omen)
 
 [Carlos Cardenas](https://github.com/arcxcc)
 
@@ -10,7 +10,7 @@
 
 [Jeremy Miles](https://github.com/jeremyjmiles)
 
-[Jeff Caldwell](https://github.com/nemo-omen)
+[Jonathan Morgan](https://github.com/jmorgan28-01)
 
 ## Introduction
 
@@ -28,7 +28,7 @@ The system encompasses secure data input and transport via HTTP, data storage in
 - __ORM__: Object Relational Mapper - A framework-specific set of classes and methods for interacting with a database
 
 ### v. References
-- [Emmett](https://emmett.sh/docs/2.2.x): A "full-stack" web framework written in Python
+- [Django](https://www.djangoproject.com/): A "full-stack" web framework written in Python
 - [HTMX](https://htmx.org/docs/): A client-side JavaScript library that enhances HTML for easy communication with the server
 - [PostgreSQL](https://www.postgresql.org/docs/): A relational SQL database
 - [Pandas](https://pandas.pydata.org/docs/user_guide/index.html): A Python library for exploring and manipulating tabular data
@@ -41,8 +41,8 @@ The ISS analysis tool will give Barrios analysts the ability to quickly transfor
 The current system is a simplified approach based on the requirements defined in [iteration 2](https://github.com/4306-team-noname/barrios/wiki/Iteration-2:-Design). With this iteration, the code's focus is basic file upload and user data persistence. Additional work is underway to prototype predictive modeling, optimization, and accuracy analysis functionality that will be integrated into the application during a future iteration.
 
 ## Proposed System
-The proposed system will use an HTTP server framework named [Emmett](https://emmett.sh) to facilitate a basic Model-View-Controller application structure. With this structure, controllers will respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling using the [Pandas](https://pandas.pydata.org) data library and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
- 
+The proposed system will use an HTTP server framework named [Django](https://www.djangoproject.com/) to facilitate a basic Model-View-Controller application structure. With this structure, controllers will respond to HTTP requests sent from a browser-based HTML interface augmented with the [HTMX](https://htmx.org) library and coordinate the creation of optimization analysis and predictive modeling using the [Pandas](https://pandas.pydata.org) data library and the [Prophet](https://facebook.github.io/prophet/docs/quick_start.html) algorithm. The system will also facilitate uploading and storing client-generated data using [PostgreSQL](https://www.postgresql.org/docs/).
+
 ### i. Overview
 
 ### ii. Functional Requirements
