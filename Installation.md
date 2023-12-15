@@ -21,15 +21,21 @@ Once the repository has been cloned or downloaded and extracted onto the host ma
 cd <installation_dir>/barrios
 ```
 
-The top-level `barrios` project directory contains three subdirectories. Only one of these directories is absolutely necessary to run the project. The `archive/` directory is included in the repository as evidence of the team's exploratory work and the `assets/' directory is included to serve images and diagrams to the project wiki. You can safely investigate or delete either directory without affecting the application or its ability to run.
+> [!INFO]
+> The top-level `barrios` project directory contains three subdirectories. Only one of these directories is necessary to run the project — the `server/' directory. The `archive/` directory is included in the repository as evidence of the team's exploratory work and the `assets/' directory is included to serve images and diagrams to the project wiki. You can safely investigate or delete either directory without affecting the application or its ability to run.
 
 ```bash
 barrios/
 ├── archive/  # Exploratory code and prototypes
 ├── assets/   # Documentation images and diagrams
-└── server/   # Real project code
+└── server/   # Real project code (do not delete)
 ```
 
+### Navigate to `server/barrios` to begin installing dependencies:
+
+```bash
+cd server/barrios
+```
 
 ## Create a virtual environment and install dependencies
 
