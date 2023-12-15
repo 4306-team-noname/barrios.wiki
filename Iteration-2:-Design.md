@@ -94,6 +94,15 @@ Domain classes are the base components of the system. Most of them, for example,
 Both `Analysis` and `Analyzer` classes are interfaces to be realized by the implementations shown in the diagram.
 
 [![Domain Classes](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-AnalysisClasses.drawio.png)](https://github.com/4306-team-noname/barrios/blob/4f1b36c123e052783b7a8eb5381e305bd7d12efd/assets/Iteration2/Barrios-AnalysisClasses.drawio.png)
+
+```mermaid
+classDiagram
+  class DashboardConfig {
+    default_auto_field : str
+    name : str
+  }
+```
+
 ### Service Classes
 Service classes, such as controllers, services, and repositories, will be implemented using basic dependency injection. As such, their relationships are modeled as dependencies.
 #### User Service
