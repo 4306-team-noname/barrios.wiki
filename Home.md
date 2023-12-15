@@ -26,6 +26,22 @@ The Barrios ISS Analysis Tool is an interactive dashboard that provides Barrios 
 
 [Jonathan Morgan](https://github.com/jmorgan28-01)
 
+## Project Iterations
+- [Iteration 1: Requirements](https://github.com/4306-team-noname/barrios/wiki/Iteration-1:-Requirements)
+- [Iteration 2: Design](https://github.com/4306-team-noname/barrios/wiki/Iteration-2:-Design)
+- [Iteration 3: RAD and First Implementation](https://github.com/4306-team-noname/barrios/wiki/Iteration-3:-RAD-and-First-Implementation)
+- [Iteration 4: Design](https://github.com/4306-team-noname/barrios/wiki/Iteration-4:-Design)
+- [Iteration 5: Final Design Document](https://github.com/4306-team-noname/barrios/wiki/Iteration-5:-Final-Design-Document)
+
+## Installation
+Installation instructions are on the [Installation Instructions](https://github.com/4306-team-noname/barrios/wiki/01-%E2%80%90-Installation) page.
+
+## User Manual
+A user manual can be found on the [User Manual](https://github.com/4306-team-noname/barrios/wiki/02-%E2%80%90-User-Manual) page.
+
+## Project Presentation
+A slideshow presentation describing the project and its implementation can be viewed through the [presentation pdf](https://github.com/4306-team-noname/barrios/blob/82d9cd14ffeae308f3123e21589db65dd1983a41/assets/Final/Presentation_Team%20Noname.pdf).
+
 ## Major Questions
 Barrios asked three questions at the beginning of this project. Those questions were:
 
@@ -88,19 +104,3 @@ The time period most likely to incur a violation of minimum resupply thresholds 
 
 Water is the most likely consumable to incur a violation of minimum resupply thresholds.
 ![Water Failure](https://github.com/4306-team-noname/barrios/blob/ff0721e778ddb1218bb342f1a5b04885b2aba6b7/assets/Final/MostLikelyFailureConsumable.png)
-
-## Installation
-Installation instructions are on the [Installation Instructions](https://github.com/4306-team-noname/barrios/wiki/01-%E2%80%90-Installation) page.
-
-## User Manual
-A user manual can be found on the [User Manual](https://github.com/4306-team-noname/barrios/wiki/02-%E2%80%90-User-Manual) page.
-
-## Project Iterations
-- [Iteration 1: Requirements](https://github.com/4306-team-noname/barrios/wiki/Iteration-1:-Requirements)
-- [Iteration 2: Design](https://github.com/4306-team-noname/barrios/wiki/Iteration-2:-Design)
-- [Iteration 3: RAD and First Implementation](https://github.com/4306-team-noname/barrios/wiki/Iteration-3:-RAD-and-First-Implementation)
-- [Iteration 4: Design](https://github.com/4306-team-noname/barrios/wiki/Iteration-4:-Design)
-- [Iteration 5: Final Design Document](https://github.com/4306-team-noname/barrios/wiki/Iteration-5:-Final-Design-Document)
-
-## Project Presentation
-A slideshow presentation describing the project and its implementation can be viewed through the [presentation pdf](https://github.com/4306-team-noname/barrios/blob/82d9cd14ffeae308f3123e21589db65dd1983a41/assets/Final/Presentation_Team%20Noname.pdf).
