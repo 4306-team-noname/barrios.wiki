@@ -1,9 +1,13 @@
+## [Software Engineering](https://github.com/edogdu/software-engineering-course) — Fall 2023
+
+[Dr Erdogan Dogdu](https://github.com/edogdu)
+
+[Angelo State University](https://angelo.edu)
+
 The Barrios ISS Analysis Tool provides an interactive dashboard that includes:
 - A high-level overview of all current analyses and predictions
 - The ability to upload updated datasets for adjusted analyses and predictions
 - Detailed views of usage analysis, shipment optimizations, and resupply predictions
-
-This project was produced by Team Noname during the fall semester of 2023 for [Dr Erdogan Dogdu's](https://github.com/edogdu) [Software Engineering course](https://github.com/edogdu/software-engineering-course) at [Angelo State University](https://angelo.edu).
 
 ## Team Noname
 
