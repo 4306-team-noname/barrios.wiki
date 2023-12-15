@@ -2,7 +2,7 @@
 
 ## Team Noname
 
-[Jonathan Morgan](https://github.com/jmorgan28-01)
+[Jeff Caldwell](https://github.com/nemo-omen)
 
 [Carlos Cardenas](https://github.com/arcxcc)
 
@@ -10,7 +10,7 @@
 
 [Jeremy Miles](https://github.com/jeremyjmiles)
 
-[Jeff Caldwell](https://github.com/nemo-omen)
+[Jonathan Morgan](https://github.com/jmorgan28-01)
 
 ## Vision Statement
 Team Noname plans to provide Barrios Technology with a web application that gives users access to predictive modeling and forecasts based on past ISS consumables data. The application's interface will allow users to update past consumables data and view a dashboard that includes analysis of past outcomes and future predictions.
