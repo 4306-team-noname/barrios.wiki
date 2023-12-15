@@ -1,13 +1,16 @@
+## Description
+
+The Barrios ISS Analysis Tool is an interactive dashboard that provides Barrios analysts:
+- A high-level overview of all current analyses and predictions
+- The ability to upload updated datasets for adjusted analyses and predictions
+- Detailed views of usage analysis, shipment optimizations, and resupply predictions
+
 ## [Software Engineering](https://github.com/edogdu/software-engineering-course) — Fall 2023
 
 [Dr Erdogan Dogdu](https://github.com/edogdu)
 
 [Angelo State University](https://angelo.edu)
 
-The Barrios ISS Analysis Tool provides an interactive dashboard that includes:
-- A high-level overview of all current analyses and predictions
-- The ability to upload updated datasets for adjusted analyses and predictions
-- Detailed views of usage analysis, shipment optimizations, and resupply predictions
 
 ## Team Noname
 
