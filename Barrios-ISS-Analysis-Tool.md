@@ -14,7 +14,7 @@ The Barrios ISS Analysis Tool is an interactive dashboard that provides Barrios 
 
 ## Team Noname
 
-[Jonathan Morgan](https://github.com/jmorgan28-01)
+[Jeff Caldwell](https://github.com/nemo-omen)
 
 [Carlos Cardenas](https://github.com/arcxcc)
 
@@ -22,7 +22,7 @@ The Barrios ISS Analysis Tool is an interactive dashboard that provides Barrios 
 
 [Jeremy Miles](https://github.com/jeremyjmiles)
 
-[Jeff Caldwell](https://github.com/nemo-omen)
+[Jonathan Morgan](https://github.com/jmorgan28-01)
 
 ## Installation
 Installation instructions are on the [Installation Instructions](#) page.
