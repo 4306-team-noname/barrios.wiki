@@ -120,6 +120,10 @@ All data loaded successfully!
 🙭 Good luck out there!
 ```
 
+> [!IMPORTANT]
+> Files uploaded to or seeded to the IMS Analysis Tool database should conform to specifications defined in the [CSV Data Guidelines](https://github.com/4306-team-noname/barrios/wiki/CSV-Data-Guidelines)
+
+
 ## Start the server
 
 Now that the setup is all out of the way, it's time to start the server:
