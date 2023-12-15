@@ -89,6 +89,53 @@ Models will either represent optimized, forecast, or analysis data or act as the
 
 ## Class Diagrams
 
+### Common Classes and Packages
+The following classes and packages are used ac ross the application to provide various pieces of functionality.
+
+#### Classes
+
+```mermaid
+
+classDiagram
+  class AnalysisForm {
+    consumable_name : ModelChoiceField
+    end_date : ModelChoiceField
+    start_date : ModelChoiceField
+  }
+  class Result {
+    error : Optional[str]
+    ok : bool
+    value : Optional[Any]
+  }
+
+
+```
+#### Packages
+
+```mermaid
+
+classDiagram
+  class common {
+  }
+  class conditionalredirect {
+  }
+  class consumable_helpers {
+  }
+  class date_helpers {
+  }
+  class flight_plan_crew_helpers {
+  }
+  class flightplan_helpers {
+  }
+  class forms {
+  }
+  class result {
+  }
+
+
+```
+
+
 ### User Classes
 
 ```mermaid
