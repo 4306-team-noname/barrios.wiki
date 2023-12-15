@@ -103,4 +103,4 @@ A user manual can be found on the [User Manual](https://github.com/4306-team-non
 - [Iteration 5: Final Design Document](https://github.com/4306-team-noname/barrios/wiki/Iteration-5:-Final-Design-Document)
 
 ## Project Presentation
-A slideshow presentation describing the project and its implementation can be found on the [Presentation](https://github.com/4306-team-noname/barrios/wiki/09-%E2%80%90-Presentation](https://github.com/4306-team-noname/barrios/blob/82d9cd14ffeae308f3123e21589db65dd1983a41/assets/Final/Presentation_Team%20Noname.pdf) page.
+A slideshow presentation describing the project and its implementation can be viewed through the [presentation pdf](https://github.com/4306-team-noname/barrios/blob/82d9cd14ffeae308f3123e21589db65dd1983a41/assets/Final/Presentation_Team%20Noname.pdf).
