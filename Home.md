@@ -85,6 +85,7 @@ The time period most likely to incur a violation of minimum resupply thresholds 
 ![Resupply Failure Period](https://github.com/4306-team-noname/barrios/blob/ff0721e778ddb1218bb342f1a5b04885b2aba6b7/assets/Final/MostLikelyFailurePeriod.png)
 
 > 2. Which consumables item(s) are most likely to incur a violation of minimum supply thresholds in the next two years of the future Flight Plan timeline?
+
 Water is the most likely consumable to incur a violation of minimum resupply thresholds.
 ![Water Failure](https://github.com/4306-team-noname/barrios/blob/ff0721e778ddb1218bb342f1a5b04885b2aba6b7/assets/Final/MostLikelyFailureConsumable.png)
 
