@@ -22,7 +22,7 @@ cd <installation_dir>/barrios
 ```
 
 > [!NOTE]
-> The top-level `barrios` project directory contains three subdirectories. Only one of these directories is necessary to run the project — the `server/` directory. The `archive/` directory is included in the repository as evidence of the team's exploratory work, and the `assets/` directory is included to serve images and diagrams to the project wiki. You can safely investigate or delete either directory without affecting the application or its ability to run.
+> The top-level `barrios/` project directory contains three subdirectories. Only one of these directories is necessary to run the project — the `server/` directory. The `archive/` directory is included in the repository as evidence of the team's exploratory work, and the `assets/` directory is included to serve images and diagrams to the project wiki. You can safely investigate or delete either directory without affecting the application or its ability to run. __All other files in the top-level `barrios/` directory are necessary__.
 
 ```bash
 barrios/
@@ -31,38 +31,48 @@ barrios/
 └── server/   # Real project code (do not delete)
 ```
 
-### Navigate to `server/barrios` to begin installing dependencies:
-
-```bash
-cd server/barrios
-```
-
 ## Create a virtual environment and install dependencies
 
-Run these three commands from the top-level `barrios` directory:
+Run these three commands from the top-level `barrios/` directory:
 
 ```bash
+# create a virtual environment
 python -m venv .venv
-source .venv/Scripts/activate #  Windows
-source .venv/bin/activate #  Mac/Linux
+
+# Activate the virtual environment
+source .venv/Scripts/activate #  On Windows
+source .venv/bin/activate #  On Mac/Linux
+
+# Install project dependencies
 pip install -r requirements.txt
 ```
 
-#### Start Docker images
+## Install and initialize the development database
 
-Start `docker-compose` from the root directory of the application (i.e. `barrios/`).
+### Edit postgres user and password in `docker-compose` file
+Open `barrios/docker-compose.yml` in a text editor and edit line `9` to add your preferred postgres admin password. You can also leave it as it is if you're only evaluating a development version of this app.
+
+```yaml
+environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}  # change password to whatever you want
+```
+
+The postgres password will be referred to as `<POSTGRES_PASSWORD>` for the remainder of this guide.
+
+While still in the `barrios/` directory, run the following to create a containerized Postgres database:
 
 ```bash
 docker-compose up
 ```
+
 This will pull the necessary docker images and set them up so you have a PostgreSQL server and a PGAdmin server running.
 
 #### Set up the database through PGAdmin
 1. __Connect to the database server with PGAdmin__
-   1. 1. In a browser, navigate to `localhost:5050` (or `http://127.0.0.1:50`, if you're feeling verbose). This will open a setup page for PGAdmin. It will ask you to set a master password. Set it to whatever you want.
+   1. 1. In a browser, navigate to `localhost:5050` (or `http://127.0.0.1:5050`, if you're feeling verbose). This will open a setup page for PGAdmin. It will ask you to set a master password. Set it to whatever you want.
    2. In `Quick Links` on the front page, click `Add New Server`.
    3. On the tab labeled `General`, set the `Name` to `postgres`.
-   4. In the `Connection` tab, set the `Host name/address` to `postgres` the username to `postgres`, and the password to `changeme`. You can toggle `Save password` if you want.
+   4. In the `Connection` tab, set the `Host name/address` to `postgres`, the username to `postgres`, and the password to `<POSTGRES_PASSWORD>`. You can toggle `Save password` if you want.
    5. Click `Save`
 2. __Set up the database user__
    1. This will add the `postgres` server you loaded from the docker container. In the left sidebar, click `Servers`, then `postgres` to expand the menu.
@@ -78,29 +88,26 @@ This will pull the necessary docker images and set them up so you have a Postgre
 
 #### Create a superuser and seed the database
 
-1. Make sure you're in the `server/barrios` directory. You're going to need to run one script and one Django command. Before running the script, you may need to make sure that you have the correct permissions to do so. If you're on Windows, navigate to the directory using `GitBash`. If you're on Linux, just navigate to the directory using a terminal. Then, run this command to change the script's permissions:
+1. Navigate to the `barrios/server/barrios` directory. You're going to need to run one script and one Django command. Before running the script, you should make sure that you have the correct permissions to do so. Run this command to change the script's permissions:
 
 ```bash
 chmod 775 resetdb.sh
 ```
 
-  I don't use Windows, so I honestly don't know if the above is necessary (nor do I know if it will even do anything). It's required for Linux, though.
+2. Open the script in a text editor and change the `ADMIN_EMAIL` and `ADMIN_USERNAME` variables on lines `22` and `23`. If you don't change it, the admin username (for testing purposes only) will be `admin`, and the email will be `testadmin@example.com.
 
-2. Open the script in a text editor and change the `ADMIN_EMAIL` and `ADMIN_USERNAME` variables. This isn't necessarily required unless you're testing out the application's email capabilities (reset password, etc). If you don't change it, the admin username (for testing purposes only) will be `admin`.
+3. Run the script with the command `./resetdb.sh`. It will ask you if you want to proceed. Type `yes`. The script will then attempt to drop all of the data from an existing `barrios` database and reset all the tables to match the application's models. When it's done, it will prompt you for a password. Enter a password.
 
-3. Run the script with the command `./resetdb.sh`. It will ask you if you want to proceed. Type `yes`. The script will then attempt to drop all of the data from an existing `barrios` database and reset all of the tables so they match the application's models. When it's done, it will prompt you for a password.
-
-4. Now, it's time to seed the database with the Barrios data. Copy everything except ` inventory_mgmt_system_consumables_20220101-20230905_header.csv` from the Barrios dataset into `server/barrios/media/seed_data` (that file has no header and I'm still trying to figure out how to properly rewrite it so it's usable).
-
-5. From the `server/barrios` directory, run the following command to seed the database with the Barrios data:
+4. From the `barrios/server/barrios` directory, run the following command to seed the database with the Barrios data:
 
 ```bash
 python manage.py init_data
 ```
+
 It will list all of the files being loaded. If there are any errors, or any files don't match expected data types, it will tell you. If everything went well, it will output:
 
 ```
-11 of 11 files were saved to the database successfully.
+n of n files were saved to the database successfully.
 All data loaded successfully!
 🙭 Good luck out there!
 ```
@@ -112,3 +119,5 @@ Now that the setup is all out of the way, it's time to start the server:
 ```bash
 python manage.py runserver
 ```
+
+Refer to the [User Manual](https://github.com/4306-team-noname/barrios/wiki/User-Manual) for instructions on running the application.
