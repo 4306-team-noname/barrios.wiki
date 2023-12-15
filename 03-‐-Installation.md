@@ -121,7 +121,7 @@ All data loaded successfully!
 ```
 
 > [!IMPORTANT]
-> Files uploaded to or seeded to the IMS Analysis Tool database should conform to specifications defined in the [CSV Data Guidelines](https://github.com/4306-team-noname/barrios/wiki/CSV-Data-Guidelines)
+> Files uploaded to or seeded to the IMS Analysis Tool database should conform to specifications defined in the [CSV Data Guidelines](https://github.com/4306-team-noname/barrios/wiki/07-%E2%80%90-CSV-Data-Guidelines)
 
 
 ## Start the server
@@ -132,4 +132,4 @@ Now that the setup is all out of the way, it's time to start the server:
 python manage.py runserver
 ```
 
-Refer to the [User Manual](https://github.com/4306-team-noname/barrios/wiki/User-Manual) for instructions on running the application.
+Refer to the [User Manual](https://github.com/4306-team-noname/barrios/wiki/04-%E2%80%90-User-Manual) for instructions on running the application.
