@@ -1,14 +1,35 @@
 > [!IMPORTANT]
-> These installation instructions cover installing and running the __development version__ of the ISS Analysis Tool. This software is a demonstration and should not yet be considered "production-ready" and further development is required to make it suitable to use in a production environment. For further development, please contact the members of [Team Noname](https://github.com/4306-team-noname/barrios/wiki/Barrios-ISS-Analysis-Tool) 
-
-## Prerequisites
-A running PostgreSQL server is required for the Barrios IS Analysis Tool. Installation instructions for PostgreSQL can be found [on their website](https://www.postgresql.org/). The development version of the analysis tool at the [project repository](https://github.com/4306-team-noname/barrios) includes Docker images with Postgres and PGAdmin.
+> These installation instructions cover installing and running a __development version__ of the ISS Analysis Tool. This software is a demonstration and should not yet be considered "production-ready" and further development is required to make it suitable to use in a production environment. For further development, please contact the members of [Team Noname](https://github.com/4306-team-noname/barrios/wiki/Barrios-ISS-Analysis-Tool) 
 
 > [!IMPORTANT]
-> If running the development version, you must have Docker and Docker Compose installed on the host computer for everything to work correctly. Both can be obtained by installing [Docker Desktop](https://www.docker.com/products/docker-desktop/). If you don't want to install Docker Desktop, follow the installation instructions for installing the [Docker Engine](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) separately.
+> You must have Docker and Docker Compose installed on the host computer for everything to work correctly. Both can be obtained by installing [Docker Desktop](https://www.docker.com/products/docker-desktop/). If you don't want to install Docker Desktop, follow the installation instructions for installing the [Docker Engine](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) separately.
 
 ## Installing the ISS Analysis Tool
-First, clone or download the [project repository](https://github.com/4306-team-noname/barrios)
+First, clone or download the [project repository](https://github.com/4306-team-noname/barrios). Navigate to a suitable directory on the host machine and run one of the following commands:
+
+```bash
+# Clone via http
+git clone https://github.com/4306-team-noname/barrios.git
+
+# or clone via ssh
+git clone git@github.com:4306-team-noname/barrios.git
+```
+
+Once the repository has been cloned or downloaded and extracted onto the host machine, navigate to the `barrios` directory to install the project's dependencies and initialize the tool's seed data.
+
+```bash
+cd <installation_dir>/barrios
+```
+
+The top-level `barrios` project directory contains three subdirectories. Only one of these directories is absolutely necessary to run the project. The `archive/` directory is included in the repository as evidence of the team's exploratory work and the `assets/' directory is included to serve images and diagrams to the project wiki. You can safely investigate or delete either directory without affecting the application or its ability to run.
+
+```bash
+barrios/
+├── archive/  # Exploratory code and prototypes
+├── assets/   # Documentation images and diagrams
+└── server/   # Real project code
+```
+
 
 ## Create a virtual environment and install dependencies
 
