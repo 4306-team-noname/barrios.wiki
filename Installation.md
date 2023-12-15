@@ -67,7 +67,7 @@ docker-compose up
 
 This will pull the necessary docker images and set them up so you have a PostgreSQL server and a PGAdmin server running.
 
-#### Set up the database through PGAdmin
+### Set up the database through PGAdmin
 1. __Connect to the database server with PGAdmin__
    1. 1. In a browser, navigate to `localhost:5050` (or `http://127.0.0.1:5050`, if you're feeling verbose). This will open a setup page for PGAdmin. It will ask you to set a master password. Set it to whatever you want.
    2. In `Quick Links` on the front page, click `Add New Server`.
@@ -86,7 +86,7 @@ This will pull the necessary docker images and set them up so you have a Postgre
     2.  In the `General` tab, set the `Database` to `barrios`, and the `Owner` to `barrios`
     3.  Click `Save`
 
-#### Create a superuser and seed the database
+## Create a superuser and seed the database
 
 1. Navigate to the `barrios/server/barrios` directory. You're going to need to run one script and one Django command. Before running the script, you should make sure that you have the correct permissions to do so. Run this command to change the script's permissions:
 
@@ -98,7 +98,15 @@ chmod 775 resetdb.sh
 
 3. Run the script with the command `./resetdb.sh`. It will ask you if you want to proceed. Type `yes`. The script will then attempt to drop all of the data from an existing `barrios` database and reset all the tables to match the application's models. When it's done, it will prompt you for a password. Enter a password.
 
-4. From the `barrios/server/barrios` directory, run the following command to seed the database with the Barrios data:
+## (OPTIONAL) Seed the database
+
+1. Clone the seed data: A collection of seed data is located in a private repository. If you do not have access to this repository, contact [Jeff Caldwell](https://github.com/nemo-omen/) fo access.
+
+```bash
+git clone https://github.com/4306-team-noname/seed-data.git media/seed-data
+```
+
+2. From the `barrios/server/barrios` directory, run the following command to seed the database with the Barrios data:
 
 ```bash
 python manage.py init_data
@@ -112,7 +120,7 @@ All data loaded successfully!
 🙭 Good luck out there!
 ```
 
-### Start the server
+## Start the server
 
 Now that the setup is all out of the way, it's time to start the server:
 
