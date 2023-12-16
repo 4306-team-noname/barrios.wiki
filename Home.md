@@ -27,11 +27,13 @@ The Barrios ISS Analysis Tool is an interactive dashboard that provides Barrios 
 [Jonathan Morgan](https://github.com/jmorgan28-01)
 
 ## Key Pages
-- [RAD](https://github.com/4306-team-noname/barrios/wiki/01-%E2%80%90-RAD)
-- [SDD](https://github.com/4306-team-noname/barrios/wiki/02-%E2%80%90-SDD)
-- [Installation](https://github.com/4306-team-noname/barrios/wiki/03-%E2%80%90-Installation)
-- [User Manual](https://github.com/4306-team-noname/barrios/wiki/04-%E2%80%90-User-Manual)
-- [Presentation](https://github.com/4306-team-noname/barrios/wiki/05-%E2%80%90-Presentation)
+1. [RAD](https://github.com/4306-team-noname/barrios/wiki/01-%E2%80%90-RAD)
+2. [SDD](https://github.com/4306-team-noname/barrios/wiki/02-%E2%80%90-SDD)
+3. [Installation](https://github.com/4306-team-noname/barrios/wiki/03-%E2%80%90-Installation)
+4. [User Manual](https://github.com/4306-team-noname/barrios/wiki/04-%E2%80%90-User-Manual)
+5. [Presentation](https://github.com/4306-team-noname/barrios/wiki/05-%E2%80%90-Presentation)
+6. [Project Demo]()
+7. [Project Repository](https://github.com/4396-team-noname/barrios)
 
 ## Major Questions
 Barrios asked three questions at the beginning of this project. Those questions were:
