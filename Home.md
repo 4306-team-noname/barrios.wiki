@@ -32,7 +32,7 @@ The Barrios ISS Analysis Tool is an interactive dashboard that provides Barrios 
 3. [Installation](https://github.com/4306-team-noname/barrios/wiki/03-%E2%80%90-Installation)
 4. [User Manual](https://github.com/4306-team-noname/barrios/wiki/04-%E2%80%90-User-Manual)
 5. [Presentation](https://github.com/4306-team-noname/barrios/wiki/05-%E2%80%90-Presentation)
-6. [Project Demo]()
+6. [Project Demo](https://youtu.be/X-O38fY-7ps)
 7. [Project Repository](https://github.com/4396-team-noname/barrios)
 
 ## Major Questions
